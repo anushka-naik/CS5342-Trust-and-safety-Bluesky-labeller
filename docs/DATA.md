@@ -122,3 +122,21 @@ labelled for research only; **no labels were emitted to the network**. Gold
 labels for real accounts say *possible* impersonation. Before any deployment,
 real positives should be re-checked live, because accounts change and some may
 already be suspended.
+
+## 7. `data.csv` schema
+| Column | Description |
+|---|---|
+| `case_id` | Prefix gives the source: C = handoff, R = collected real, F = fresh-1, G = fresh-2, S = synthetic, T = red team |
+| `source`, `is_synthetic` | Origin of the case |
+| `split` | `dev`, `test`, `redteam`, `fresh1` or `fresh2` |
+| `url`, `post_uri` | Bluesky post or profile URL and AT-URI |
+| `author_handle`, `author_did`, `author_display_name`, `author_bio` | Author account fields |
+| `post_text` | Post content (empty for profile-level cases) |
+| `bsky_verified` | `valid`, `none` or `unknown` |
+| `account_created_at`, `post_created_at` | ISO timestamps |
+| `handle_history` | Previous handles, `\|`-separated |
+| `target_entity` | Registry id of the identity involved |
+| `expected_label` | One of the three labels, `none`, or `ambiguous` (excluded from metrics) |
+| `case_category`, `annotation_rationale` | Case type and the reason for the gold label |
+| `bluesky_moderation_label` | `impersonation`, `none`, `unchecked`, or `n/a` for synthetic |
+| `annotator_1_label`, `annotator_2_label`, `adjudication_note` | Annotation record |
