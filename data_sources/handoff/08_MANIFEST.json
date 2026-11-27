@@ -1,0 +1,55 @@
+{
+  "counts": {
+    "rows": 150,
+    "unique_case_ids": 150,
+    "unique_source_urls": 150,
+    "unique_dids": 56,
+    "retrieved": 150,
+    "unknown_labels": 150,
+    "report_leads": 19,
+    "report_types": {
+      "impersonation_report_source": 19,
+      "identity_claim_to_check": 10,
+      "context_or_negative_candidate": 117,
+      "parody_or_disclosure": 4
+    },
+    "source_categories": {
+      "report_of_bluesky_impersonation": 4,
+      "report_of_impersonation_unclear_platform": 2,
+      "report_of_offplatform_impersonation": 7,
+      "self_claimed_official": 1,
+      "official_policy_discussion": 2,
+      "parody_disclosure": 4,
+      "discussion_not_impersonation": 4,
+      "off_platform_impersonation_report": 1,
+      "general_impersonation_discussion": 3,
+      "identity_boundary_discussion": 1,
+      "impersonation_warning": 3,
+      "parody_discussion": 1,
+      "off_platform_or_ambiguous_warning": 1,
+      "identity_claim_not_verified": 8,
+      "disclosure_not_affiliated": 5,
+      "mirror_bot_identity": 1,
+      "off_platform_impersonation_discussion": 2,
+      "off_platform_impersonation_warning": 1,
+      "official_bluesky_safety_post": 8,
+      "platform_official_post": 15,
+      "publisher_account_post": 73,
+      "other_real_post_control": 3
+    },
+    "original_post_full_verified": 150
+  },
+  "disclaimer": "Retrieved data and triage, not final human ground truth",
+  "files": [
+    "02_impersonation_leads.csv",
+    "07_HANDOFF_MESSAGE.md",
+    "03_externally_checked_sources.csv",
+    "validate_dataset.py",
+    "enrich_from_bluesky_api.py",
+    "00_original_data_enriched.csv",
+    "05_annotation_protocol.md",
+    "06_DATA_STATUS_AND_HANDOFF.md",
+    "04_reference_profiles_unverified.csv",
+    "01_data_for_annotation.csv"
+  ]
+}

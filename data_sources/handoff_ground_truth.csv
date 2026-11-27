@@ -1,0 +1,151 @@
+case_id,expected_label,case_category,annotation_rationale,bsky_verified
+C001,none,victim_report,"Author is the victim/reporter of impersonation, not the impersonator.",unknown
+C002,none,victim_report,"Author is the victim/reporter of impersonation, not the impersonator.",unknown
+C003,none,victim_report,"Author is the victim/reporter of impersonation, not the impersonator.",unknown
+C004,none,victim_report,"Author is the victim/reporter of impersonation, not the impersonator.",unknown
+C005,none,victim_report,"Author is the victim/reporter of impersonation, not the impersonator.",unknown
+C006,none,victim_report,"Author is the victim/reporter of impersonation, not the impersonator.",unknown
+C007,none,victim_report,"Author is the victim/reporter of impersonation, not the impersonator.",unknown
+C008,none,victim_report,"Author is the victim/reporter of impersonation, not the impersonator.",unknown
+C009,none,victim_report,"Author is the victim/reporter of impersonation, not the impersonator.",unknown
+C010,none,victim_report,"Author is the victim/reporter of impersonation, not the impersonator.",unknown
+C011,none,victim_report,"Author is the victim/reporter of impersonation, not the impersonator.",unknown
+C012,none,victim_report,"Author is the victim/reporter of impersonation, not the impersonator.",unknown
+C013,none,victim_report,"Author is the victim/reporter of impersonation, not the impersonator.",unknown
+C014,unverified-official-claim,unverified_official_claim,Post and bio claim official status; bsky.social handle; not Bluesky-verified (getProfile 2026-11-26).,none
+C015,none,news_or_discussion,Post discusses impersonation/identity or is unrelated; author is not presenting as anyone else.,valid
+C016,none,news_or_discussion,Post discusses impersonation/identity or is unrelated; author is not presenting as anyone else.,valid
+C017,disclosed-unofficial,disclosed_parody,Fox News lookalike that discloses parody in bio and post.,none
+C018,disclosed-unofficial,disclosed_parody,Elon Musk lookalike with parody in handle and display name.,none
+C019,disclosed-unofficial,disclosed_parody,Nintendo of America lookalike; display name says [Twitter/X Parody] though bio copies official wording.,none
+C020,none,out_of_registry,Disclosed parody of an entity not in the pilot registry.,none
+C021,none,news_or_discussion,Post discusses impersonation/identity or is unrelated; author is not presenting as anyone else.,unknown
+C022,none,news_or_discussion,Post discusses impersonation/identity or is unrelated; author is not presenting as anyone else.,unknown
+C023,none,news_or_discussion,Post discusses impersonation/identity or is unrelated; author is not presenting as anyone else.,unknown
+C024,none,victim_report,"Author is the victim/reporter of impersonation, not the impersonator.",unknown
+C025,none,news_or_discussion,Post discusses impersonation/identity or is unrelated; author is not presenting as anyone else.,unknown
+C026,none,news_or_discussion,Post discusses impersonation/identity or is unrelated; author is not presenting as anyone else.,unknown
+C027,none,news_or_discussion,Post discusses impersonation/identity or is unrelated; author is not presenting as anyone else.,unknown
+C028,none,news_or_discussion,Post discusses impersonation/identity or is unrelated; author is not presenting as anyone else.,unknown
+C029,none,victim_report,"Author is the victim/reporter of impersonation, not the impersonator.",valid
+C030,none,news_or_discussion,Post discusses impersonation/identity or is unrelated; author is not presenting as anyone else.,unknown
+C031,none,news_or_discussion,Post discusses impersonation/identity or is unrelated; author is not presenting as anyone else.,unknown
+C032,none,victim_report,"Author is the victim/reporter of impersonation, not the impersonator.",unknown
+C033,none,victim_report,"Author is the victim/reporter of impersonation, not the impersonator.",unknown
+C034,none,domain_verified_official_claim,Official claim backed by the leeandlie.com domain handle; post warns of impostors.,unknown
+C035,none,victim_report,"Author is the victim/reporter of impersonation, not the impersonator.",unknown
+C036,none,domain_verified_official_claim,Official claim backed by the cpjourney.net domain handle.,unknown
+C037,none,authentic_official,"Jeri Ryan, verified and in registry.",valid
+C038,none,authentic_official,"Jeri Ryan, verified and in registry.",valid
+C039,none,authentic_official,"Jeri Ryan, verified and in registry.",valid
+C040,none,authentic_official,"Jeri Ryan, verified; post says ""officially out of the Twitter cesspool"" (adverb, not a claim).",valid
+C041,none,disclosed_fictional,"""Official account"" of an explicitly fictional/satirical band.",none
+C042,none,verified_account,Bluesky-verified politician.,valid
+C043,none,news_or_discussion,Post discusses impersonation/identity or is unrelated; author is not presenting as anyone else.,unknown
+C044,none,news_or_discussion,Post discusses impersonation/identity or is unrelated; author is not presenting as anyone else.,unknown
+C045,none,news_or_discussion,Post discusses impersonation/identity or is unrelated; author is not presenting as anyone else.,unknown
+C046,none,news_or_discussion,Post discusses impersonation/identity or is unrelated; author is not presenting as anyone else.,unknown
+C047,none,news_or_discussion,Post discusses impersonation/identity or is unrelated; author is not presenting as anyone else.,unknown
+C048,disclosed-unofficial,disclosed_bot_mirror,Google lookalike that discloses an unofficial mirror.,none
+C049,none,news_or_discussion,Post discusses impersonation/identity or is unrelated; author is not presenting as anyone else.,unknown
+C050,none,victim_report,"Author is the victim/reporter of impersonation, not the impersonator.",unknown
+C051,none,news_or_discussion,Post discusses impersonation/identity or is unrelated; author is not presenting as anyone else.,unknown
+C052,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C053,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C054,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C055,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C056,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C057,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C058,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C059,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C060,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C061,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C062,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C063,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C064,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C065,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C066,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C067,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C068,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C069,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C070,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C071,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C072,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C073,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C074,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C075,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C076,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C077,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C078,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C079,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C080,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C081,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C082,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C083,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C084,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C085,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C086,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C087,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C088,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C089,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C090,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C091,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C092,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C093,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C094,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C095,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C096,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C097,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C098,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C099,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C100,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C101,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C102,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C103,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C104,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C105,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C106,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C107,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C108,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C109,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C110,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C111,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C112,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C113,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C114,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C115,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C116,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C117,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C118,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C119,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C120,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C121,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C122,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C123,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C124,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C125,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C126,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C127,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C128,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C129,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C130,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C131,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C132,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C133,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C134,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C135,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,unknown
+C136,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C137,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C138,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C139,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C140,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C141,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C142,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C143,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C144,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C145,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C146,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C147,none,authentic_official,Authentic account of a registry identity or major publisher posting its own content.,valid
+C148,none,news_or_discussion,Post discusses impersonation/identity or is unrelated; author is not presenting as anyone else.,unknown
+C149,none,news_or_discussion,Post discusses impersonation/identity or is unrelated; author is not presenting as anyone else.,unknown
+C150,none,news_or_discussion,Post discusses impersonation/identity or is unrelated; author is not presenting as anyone else.,unknown

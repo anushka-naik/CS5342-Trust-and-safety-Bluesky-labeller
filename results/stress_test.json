@@ -1,0 +1,25 @@
+{
+  "emission": {
+    "cases": 674,
+    "labeled_cases": 266,
+    "by_label": {
+      "unverified-official-claim": 9,
+      "disclosed-unofficial": 118,
+      "possible-impersonation": 139
+    },
+    "label_events_emitted": 532,
+    "seconds": 3.0760407079999936,
+    "events_file": "results/emitted_labels_dryrun.jsonl"
+  },
+  "scale": {
+    "accounts": 10000,
+    "labeled": 2949,
+    "seconds_with_tracing": 195.92645091400004,
+    "throughput_per_second_warm": 192.75332270667576,
+    "latency_ms_median_traced": 18.68908400001601,
+    "latency_ms_p99_traced": 42.1491440000068,
+    "peak_memory_mb": 11.347208,
+    "cache_entries": 57315,
+    "posts_per_day_single_core": 16653887
+  }
+}

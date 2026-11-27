@@ -1,0 +1,37 @@
+{
+  "_comment": "Real public-API responses fetched 2026-11-26 (public.api.bsky.app and plc.directory), trimmed to the fields the labeler reads plus the label/verification structures. Where the source gave only a date, the time of day is rounded. The sandbox's Python network is blocked, so these were fetched with a web tool and replayed here. Re-capture with: curl 'https://public.api.bsky.app/xrpc/app.bsky.actor.getProfile?actor=<handle>'",
+  "responses": {
+    "app.bsky.actor.getProfile?actor=kateiphang.bsky.social": {
+      "did": "did:plc:wo2hffgkns74nnumdxwzspa6",
+      "handle": "kateiphang.bsky.social",
+      "displayName": "Katie Phang",
+      "description": "Truth-Teller | Independent Journalist and Trial Lawyer | @katiephangnews on YouTube",
+      "createdAt": "2025-08-29T19:28:59.498Z",
+      "followersCount": 28, "followsCount": 13, "postsCount": 3,
+      "labels": [{"src": "did:plc:ar7c4by46qjdydhdevvrndac", "uri": "did:plc:wo2hffgkns74nnumdxwzspa6", "val": "impersonation", "cts": "2025-09-11T00:00:00.000Z"}]
+    },
+    "app.bsky.feed.getPosts?uris=at%3A%2F%2Fdid%3Aplc%3Awo2hffgkns74nnumdxwzspa6%2Fapp.bsky.feed.post%2F3lxnkxsagdk2x": {
+      "posts": [{
+        "uri": "at://did:plc:wo2hffgkns74nnumdxwzspa6/app.bsky.feed.post/3lxnkxsagdk2x",
+        "author": {"did": "did:plc:wo2hffgkns74nnumdxwzspa6", "handle": "kateiphang.bsky.social", "displayName": "Katie Phang"},
+        "record": {"$type": "app.bsky.feed.post", "text": "Trump's challenge is unlikely to succeed. The Supreme Court has historically deferred to Congress on trade", "createdAt": "2025-08-30T12:00:00.000Z"},
+        "likeCount": 0, "repostCount": 0, "replyCount": 0, "quoteCount": 0
+      }]
+    },
+    "did:plc:wo2hffgkns74nnumdxwzspa6/log/audit": [
+      {"did": "did:plc:wo2hffgkns74nnumdxwzspa6", "operation": {"type": "plc_operation", "prev": null, "alsoKnownAs": ["at://kateiphang.bsky.social"]}, "nullified": false, "createdAt": "2025-08-29T19:26:27.000Z"}
+    ],
+    "app.bsky.actor.getProfile?actor=nytimes.com": {
+      "did": "did:plc:eclio37ymobqex2ncko63h4r",
+      "handle": "nytimes.com",
+      "displayName": "The New York Times",
+      "description": "We seek the truth and help people understand the world. All election coverage is free in our app.",
+      "createdAt": "2023-06-05T18:50:31.498Z",
+      "verification": {"verifiedStatus": "valid", "trustedVerifierStatus": "none", "verifications": [{"issuer": "did:plc:z72i7hdynmk6r22z27h6tvur", "isValid": true, "createdAt": "2025-04-21T00:00:00.000Z"}]},
+      "labels": []
+    },
+    "did:plc:eclio37ymobqex2ncko63h4r/log/audit": [
+      {"did": "did:plc:eclio37ymobqex2ncko63h4r", "operation": {"type": "plc_operation", "alsoKnownAs": ["at://nytimes.com"]}, "nullified": false}
+    ]
+  }
+}

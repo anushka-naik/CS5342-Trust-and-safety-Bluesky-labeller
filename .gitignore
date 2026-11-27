@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets (Ozone labeler credentials, see docs/DEPLOYMENT.md)
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

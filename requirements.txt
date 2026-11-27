@@ -1,0 +1,7 @@
+# Core labeler, evaluation and tests: Python 3.9+ standard library only.
+# Optional extras:
+pytest>=7          # run the unit tests (python -m pytest)
+matplotlib>=3.5    # charts in results/ (evaluate.py skips them if missing)
+# Only needed to emit REAL labels to Bluesky (label.py OzoneEmitter):
+# atproto>=0.0.50
+# python-dotenv>=1.0

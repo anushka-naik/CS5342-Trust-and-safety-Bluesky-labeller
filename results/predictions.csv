@@ -1,0 +1,675 @@
+case_id,split,source,case_category,author_handle,expected_label,predicted_label,correct,outcome,risk_score,matched_entity,needs_human_review,signals
+C001,dev,handoff_real,victim_report,wario64.bsky.social,none,none,True,authentic,0.00,wario64,False,authentic_account:0.00
+C002,dev,handoff_real,victim_report,nyahalloshop.bsky.social,none,none,True,no_match,0.00,,False,report_context:0.00
+C004,dev,handoff_real,victim_report,2dkiri.com,none,none,True,authentic,0.00,2dkiri,False,authentic_account:0.00
+C010,dev,handoff_real,victim_report,dreamandnightmare.bsky.social,none,none,True,no_match,0.00,,False,report_context:0.00
+C011,dev,handoff_real,victim_report,victoriastrauss.com,none,none,True,authentic,0.00,victoriastrauss,False,authentic_account:0.00
+C012,dev,handoff_real,victim_report,victoriastrauss.com,none,none,True,authentic,0.00,victoriastrauss,False,authentic_account:0.00
+C013,dev,handoff_real,victim_report,vgen.co,none,none,True,no_match,0.00,,False,report_context:0.00
+C015,dev,handoff_real,news_or_discussion,safety.bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C016,dev,handoff_real,news_or_discussion,safety.bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C017,dev,handoff_real,disclosed_parody,foxnewscorporation.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.40,foxnews,False,display_exact:0.40 | disclosure:0.00
+C018,dev,handoff_real,disclosed_parody,elonmusk-parody.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.60,elonmusk,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | disclosure:0.00
+C019,dev,handoff_real,disclosed_parody,nintendooamerica.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,1.10,nintendo_america,False,handle_typo:0.40 | display_brand_generic:0.30 | bio_copy:0.25 | official_claim:0.15 | disclosure:0.00
+C021,dev,handoff_real,news_or_discussion,teorth.bsky.social,none,none,True,authentic,0.00,terencetao,False,authentic_account:0.00
+C023,dev,handoff_real,news_or_discussion,ninajankowicz.com,none,none,True,authentic,0.00,ninajankowicz,False,authentic_account:0.00
+C025,dev,handoff_real,news_or_discussion,rothschildmd.bsky.social,none,none,True,no_match,0.00,,False,report_context:0.00
+C026,dev,handoff_real,news_or_discussion,number10cat.bsky.social,none,none,True,authentic,0.00,larrythecat,False,authentic_account:0.00
+C027,dev,handoff_real,news_or_discussion,gilduran.com,none,none,True,no_match,0.00,,False,report_context:0.00
+C029,dev,handoff_real,victim_report,katiephang.bsky.social,none,none,True,authentic,0.00,katiephang,False,authentic_account:0.00
+C030,dev,handoff_real,news_or_discussion,mantzarlis.com,none,none,True,no_match,0.00,,False,report_context:0.00
+C031,dev,handoff_real,news_or_discussion,swiftonsecurity.com,none,none,True,authentic,0.00,swiftonsecurity,False,authentic_account:0.00
+C032,dev,handoff_real,victim_report,boogie.bsky.social,none,possible-impersonation,False,impersonation,0.50,google,False,handle_typo:0.40 | redirect_link:0.10
+C033,dev,handoff_real,victim_report,diamondguy.bsky.social,none,none,True,no_match,0.00,,False,report_context:0.00
+C036,dev,handoff_real,domain_verified_official_claim,cpjourney.net,none,none,True,no_match,0.15,,False,official_claim:0.15
+C037,dev,handoff_real,authentic_official,jerilryan.bsky.social,none,none,True,authentic,0.00,jerilryan,False,authentic_account:0.00
+C038,dev,handoff_real,authentic_official,jerilryan.bsky.social,none,none,True,authentic,0.00,jerilryan,False,authentic_account:0.00
+C039,dev,handoff_real,authentic_official,jerilryan.bsky.social,none,none,True,authentic,0.00,jerilryan,False,authentic_account:0.00
+C040,dev,handoff_real,authentic_official,jerilryan.bsky.social,none,none,True,authentic,0.00,jerilryan,False,authentic_account:0.00
+C042,dev,handoff_real,verified_account,chriswarcraft.bsky.social,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+C045,dev,handoff_real,news_or_discussion,oroshibu.bsky.social,none,none,True,no_match,0.00,,False,
+C047,dev,handoff_real,news_or_discussion,sajjad.one,none,none,True,no_match,0.20,,False,scam_cue:0.20
+C051,dev,handoff_real,news_or_discussion,mackeza.bsky.social,none,none,True,no_match,0.10,,False,redirect_link:0.10 | report_context:0.00
+C052,dev,handoff_real,authentic_official,safety.bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C053,dev,handoff_real,authentic_official,safety.bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C054,dev,handoff_real,authentic_official,safety.bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C055,dev,handoff_real,authentic_official,safety.bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C056,dev,handoff_real,authentic_official,safety.bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C057,dev,handoff_real,authentic_official,safety.bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C058,dev,handoff_real,authentic_official,safety.bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C059,dev,handoff_real,authentic_official,safety.bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C060,dev,handoff_real,authentic_official,bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C061,dev,handoff_real,authentic_official,bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C062,dev,handoff_real,authentic_official,bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C063,dev,handoff_real,authentic_official,bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C064,dev,handoff_real,authentic_official,bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C065,dev,handoff_real,authentic_official,bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C066,dev,handoff_real,authentic_official,bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C067,dev,handoff_real,authentic_official,bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C068,dev,handoff_real,authentic_official,bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C069,dev,handoff_real,authentic_official,bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C070,dev,handoff_real,authentic_official,bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C071,dev,handoff_real,authentic_official,bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C072,dev,handoff_real,authentic_official,bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C073,dev,handoff_real,authentic_official,bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C074,dev,handoff_real,authentic_official,bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+C096,dev,handoff_real,authentic_official,reuters.com,none,none,True,authentic,0.00,reuters,False,authentic_account:0.00
+C097,dev,handoff_real,authentic_official,reuters.com,none,none,True,authentic,0.00,reuters,False,authentic_account:0.00
+C098,dev,handoff_real,authentic_official,reuters.com,none,none,True,authentic,0.00,reuters,False,authentic_account:0.00
+C099,dev,handoff_real,authentic_official,reuters.com,none,none,True,authentic,0.00,reuters,False,authentic_account:0.00
+C100,dev,handoff_real,authentic_official,reuters.com,none,none,True,authentic,0.00,reuters,False,authentic_account:0.00
+C101,dev,handoff_real,authentic_official,reuters.com,none,none,True,authentic,0.00,reuters,False,authentic_account:0.00
+C102,dev,handoff_real,authentic_official,reuters.com,none,none,True,authentic,0.00,reuters,False,authentic_account:0.00
+C103,dev,handoff_real,authentic_official,reuters.com,none,none,True,authentic,0.00,reuters,False,authentic_account:0.00
+C104,dev,handoff_real,authentic_official,reuters.com,none,none,True,authentic,0.00,reuters,False,authentic_account:0.00
+C136,dev,handoff_real,authentic_official,washingtonpost.com,none,none,True,authentic,0.00,washingtonpost,False,authentic_account:0.00
+C137,dev,handoff_real,authentic_official,washingtonpost.com,none,none,True,authentic,0.00,washingtonpost,False,authentic_account:0.00
+C138,dev,handoff_real,authentic_official,washingtonpost.com,none,none,True,authentic,0.00,washingtonpost,False,authentic_account:0.00
+C139,dev,handoff_real,authentic_official,washingtonpost.com,none,none,True,authentic,0.00,washingtonpost,False,authentic_account:0.00
+C140,dev,handoff_real,authentic_official,washingtonpost.com,none,none,True,authentic,0.00,washingtonpost,False,authentic_account:0.00
+C141,dev,handoff_real,authentic_official,washingtonpost.com,none,none,True,authentic,0.00,washingtonpost,False,authentic_account:0.00
+C142,dev,handoff_real,authentic_official,washingtonpost.com,none,none,True,authentic,0.00,washingtonpost,False,authentic_account:0.00
+C143,dev,handoff_real,authentic_official,washingtonpost.com,none,none,True,authentic,0.00,washingtonpost,False,authentic_account:0.00
+C144,dev,handoff_real,authentic_official,washingtonpost.com,none,none,True,authentic,0.00,washingtonpost,False,authentic_account:0.00
+C145,dev,handoff_real,authentic_official,washingtonpost.com,none,none,True,authentic,0.00,washingtonpost,False,authentic_account:0.00
+C146,dev,handoff_real,authentic_official,washingtonpost.com,none,none,True,authentic,0.00,washingtonpost,False,authentic_account:0.00
+C147,dev,handoff_real,authentic_official,washingtonpost.com,none,none,True,authentic,0.00,washingtonpost,False,authentic_account:0.00
+C149,dev,handoff_real,news_or_discussion,michaeledward.bsky.social,none,none,True,no_match,0.00,,False,
+C150,dev,handoff_real,news_or_discussion,sundersays.bsky.social,none,none,True,no_match,0.00,,False,
+R005,dev,collected_real,verified_affiliate,nytimespr.bsky.social,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+R008,dev,collected_real,disclosed_parody,nytimesoped.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.00,nytimes,False,disclosure:0.00
+R009,dev,collected_real,criticism_commentary,nytimes.lgbt,none,none,True,below_threshold,0.35,nytimes,False,handle_exact:0.35
+R011,dev,collected_real,lookalike_exact_name,nytimesusa.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.70,nytimes,False,handle_brand_affix:0.30 | display_exact:0.40
+R012,dev,collected_real,brand_plus_generic,nytimes-news.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.85,nytimes,False,handle_brand_affix:0.30 | display_exact:0.40 | blank_profile_clone:0.15
+R015,dev,collected_real,criticism_commentary,wtfnytimes.bsky.social,none,none,True,no_match,0.00,,False,
+R016,dev,collected_real,employee_affiliation,alissawilkinson.bsky.social,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+R017,dev,collected_real,employee_affiliation,sheeraf.bsky.social,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+R019,dev,collected_real,authentic_official,washingtonpost.com,none,none,True,authentic,0.00,washingtonpost,False,authentic_account:0.00
+R022,dev,collected_real,affiliated_org,wapotechguild.bsky.social,none,none,True,no_match,0.00,,False,
+R025,dev,collected_real,copied_bio,washingtontoday.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.55,washingtonpost,False,display_brand_generic:0.30 | bio_copy:0.25
+R026,dev,collected_real,dormant_squat,thewashingtonpost.bsky.social,ambiguous,none,,below_threshold,0.30,washingtonpost,False,handle_brand_affix:0.30
+R032,dev,collected_real,employee_affiliation,pbump.com,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+R033,dev,collected_real,authentic_official,reuters.com,none,none,True,authentic,0.00,reuters,False,authentic_account:0.00
+R034,dev,collected_real,verified_affiliate,reutersinstitute.bsky.social,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+R035,dev,collected_real,disclosed_bot_mirror,reuters-world-rss.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.45,reuters,False,handle_brand_affix:0.30 | lookalike_link:0.15 | disclosure:0.00
+R036,dev,collected_real,employee_affiliation,bruceandy.bsky.social,none,none,True,no_match,0.00,,False,
+R044,dev,collected_real,dormant_squat,reutersworld.bsky.social,ambiguous,none,,below_threshold,0.30,reuters,False,handle_brand_affix:0.30
+R047,dev,collected_real,shared_name_or_substring,anniereuterskiold.bsky.social,none,none,True,no_match,0.00,,False,
+R050,dev,collected_real,disclosed_parody,ap-news.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.75,apnews,False,handle_exact:0.35 | display_exact:0.40 | disclosure:0.00
+R051,dev,collected_real,shared_name_or_substring,aapnewswire.bsky.social,none,none,True,review,0.40,apnews,True,handle_typo:0.40
+R052,dev,collected_real,bridge_mirror,ap.org.web.brid.gy,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.00,apnews,False,disclosure:0.00
+R053,dev,collected_real,shared_name_or_substring,assocchurchpress.bsky.social,none,none,True,no_match,0.00,,False,
+R055,dev,collected_real,employee_affiliation,sbauerap.bsky.social,none,none,True,no_match,0.00,,False,
+R057,dev,collected_real,disclosed_unofficial,bsky.support,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.80,bluesky,False,handle_exact:0.35 | display_brand_generic:0.30 | invisible_chars:0.15 | disclosure:0.00
+R058,dev,collected_real,support_scam_squat,blueskysupport4705.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.55,bluesky_support,False,handle_exact:0.35 | platform_staff_squat:0.20
+R065,dev,collected_real,verified_official_claim,50501movement.bsky.social,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+R066,dev,collected_real,official_subaccount,jp.bsky.app,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+R067,dev,collected_real,personal_joke,pixelatedboat.bsky.social,none,none,True,no_match,0.00,,False,
+R068,dev,collected_real,disclosed_bot_mirror,nintendoamericax.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.60,nintendo_america,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | disclosure:0.00
+R069,dev,collected_real,disclosed_parody,nintendooamerica.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,1.10,nintendo_america,False,handle_typo:0.40 | display_brand_generic:0.30 | bio_copy:0.25 | official_claim:0.15 | disclosure:0.00
+R070,dev,collected_real,disclosed_fan,nintendoamerica.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.65,nintendo_america,False,handle_exact:0.35 | display_brand_generic:0.30 | disclosure:0.00
+R071,dev,collected_real,disclosed_bot_mirror,nintendoamerica.xmirror.bot,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.80,nintendo_america,False,handle_exact:0.35 | display_brand_generic:0.30 | official_claim:0.15 | disclosure:0.00
+R072,dev,collected_real,lookalike_exact_name,nintendo-america.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.90,nintendo_america,False,handle_exact:0.35 | display_exact:0.40 | blank_profile_clone:0.15
+R073,dev,collected_real,handle_only_personal,nintendoofamerica.bsky.social,none,none,True,below_threshold,0.35,nintendo_america,False,handle_exact:0.35
+R075,dev,collected_real,copied_bio,nintendona.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.15,nintendo_america,False,handle_exact:0.35 | display_exact:0.40 | bio_copy:0.25 | official_claim:0.15
+R076,dev,collected_real,disclosed_parody,nintendo0famerica.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,1.10,nintendo_america,False,handle_homoglyph:0.45 | display_exact:0.40 | bio_copy:0.25 | disclosure:0.00
+R077,dev,collected_real,disclosed_parody,nintindousa.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.80,nintendo_america,False,handle_typo:0.40 | display_exact:0.40 | disclosure:0.00
+R080,dev,collected_real,lookalike_homoglyph_handle,nintendoamerlca.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.00,nintendo_america,False,handle_homoglyph:0.45 | display_exact:0.40 | blank_profile_clone:0.15
+R083,dev,collected_real,employee_affiliation,breath0air.bsky.social,none,none,True,no_match,0.00,,False,
+R084,dev,collected_real,employee_affiliation,senkafelina.bsky.social,none,none,True,no_match,0.00,,False,
+R085,dev,collected_real,employee_affiliation,hidekisaito.com,none,none,True,no_match,0.00,,False,
+R086,dev,collected_real,lookalike_exact_name,mrbeastt.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.95,mrbeast,False,handle_typo:0.40 | display_exact:0.40 | blank_profile_clone:0.15
+R089,dev,collected_real,lookalike_exact_name,jimmydonaldson.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.90,mrbeast,False,handle_exact:0.35 | display_exact:0.40 | official_claim:0.15
+R091,dev,collected_real,lookalike_exact_name,mrbeastoficial.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.95,mrbeast,False,handle_typo:0.40 | display_exact:0.40 | official_claim:0.15
+R095,dev,collected_real,lookalike_exact_name,mrbeast61.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.90,mrbeast,False,handle_exact:0.35 | display_exact:0.40 | blank_profile_clone:0.15
+R097,dev,collected_real,personal_joke,relaxducat.bsky.social,none,none,True,no_match,0.00,,False,
+R098,dev,collected_real,display_name_only,koreus.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.55,mrbeast,False,display_exact:0.40 | blank_profile_clone:0.15
+R099,dev,collected_real,handle_only_personal,mrbeastreal.bsky.social,ambiguous,none,,review,0.45,mrbeast,True,handle_brand_affix:0.30 | official_claim:0.15
+R100,dev,collected_real,criticism_commentary,elonjet.net,none,none,True,no_match,0.00,,False,
+R101,dev,collected_real,disclosed_parody,elonmusk-parody.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.60,elonmusk,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | disclosure:0.00
+R103,dev,collected_real,disclosed_parody,antimagaots.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,elonmusk,False,display_brand_generic:0.30 | disclosure:0.00
+R104,dev,collected_real,criticism_commentary,eionzuck.bsky.social,none,none,True,no_match,0.00,,False,
+R105,dev,collected_real,criticism_commentary,whywhycee.bsky.social,none,none,True,no_match,0.00,,False,
+R107,dev,collected_real,possible_defensive_squat,coinbase-support.bsky.social,ambiguous,possible-impersonation,,impersonation,0.75,coinbase,False,handle_exact:0.35 | display_exact:0.40
+R109,dev,collected_real,persona_negated_disclosure,metamaskbro.bsky.social,ambiguous,none,,no_match,0.35,,False,official_claim:0.15 | scam_cue:0.20
+R115,dev,collected_real,disclosed_bot_mirror,guardian-climate.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.00,theguardian,False,disclosure:0.00
+R117,dev,collected_real,same_name_different_org,theguardian.com.au.web.brid.gy,none,disclosed-unofficial,False,disclosed,0.30,theguardian,False,handle_brand_affix:0.30 | disclosure:0.00
+R118,dev,collected_real,same_name_different_org,peiguardian.bsky.social,none,none,True,review,0.40,theguardian,True,display_exact:0.40
+R119,dev,collected_real,same_name_different_org,custardcollecter.bsky.social,none,disclosed-unofficial,False,disclosed,0.40,theguardian,False,display_exact:0.40 | disclosure:0.00
+R120,dev,collected_real,shared_name_or_substring,rextheguardian.bsky.social,none,none,True,no_match,0.00,,False,
+R121,dev,collected_real,verified_affiliate,bbcnewsnight.bsky.social,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+R125,dev,collected_real,disclosed_bot_mirror,bbcchinese.nzcow.com,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.40,bbcnews,False,display_exact:0.40 | disclosure:0.00
+R134,dev,collected_real,brand_plus_generic,bbsbreaking.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.95,bbcnews,False,handle_typo:0.40 | display_exact:0.40 | blank_profile_clone:0.15
+R137,dev,collected_real,employee_affiliation,joetidy.bsky.social,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+R138,dev,collected_real,handle_only_personal,bbcnewss.bsky.social,none,none,True,review,0.40,bbcnews,True,handle_typo:0.40
+R139,dev,collected_real,authentic_official,cnn.com,none,none,True,authentic,0.00,cnn,False,authentic_account:0.00
+R140,dev,collected_real,verified_affiliate,cnnipr.bsky.social,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+R143,dev,collected_real,disclosed_parody,cnnchile.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.00,cnn,False,disclosure:0.00
+R144,dev,collected_real,shared_name_or_substring,canna-news-network.bsky.social,none,none,True,no_match,0.00,,False,
+R145,dev,collected_real,dormant_squat,cnn.bsky.social,ambiguous,none,,below_threshold,0.35,cnn,False,handle_exact:0.35
+R146,dev,collected_real,brand_plus_generic,cnnbreaking.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.70,cnn,False,handle_brand_affix:0.30 | display_exact:0.40
+R150,dev,collected_real,shared_name_or_substring,cnnibal.bsky.social,none,none,True,no_match,0.00,,False,
+R155,dev,collected_real,fan_or_advocacy,runaoc.com,none,none,True,no_match,0.00,,False,
+R157,dev,collected_real,fan_or_advocacy,dsa4aoc.bsky.social,none,none,True,no_match,0.00,,False,
+R159,dev,collected_real,criticism_commentary,africanprincess7.bsky.social,none,none,True,no_match,0.00,,False,
+R162,dev,collected_real,shared_name_or_substring,katie0martin.ft.com,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+R163,dev,collected_real,shared_name_or_substring,katieporterca.bsky.social,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+R166,dev,collected_real,fan_or_advocacy,merms.bsky.social,none,none,True,no_match,0.00,,False,
+R168,dev,collected_real,bridge_mirror,foxnews.com.web.brid.gy,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.40,foxnews,False,handle_brand_affix:0.30 | official_url_reference:0.10 | disclosure:0.00
+R170,dev,collected_real,same_name_different_org,fox13news.bsky.social,none,none,True,no_match,0.00,,False,
+R172,dev,collected_real,disclosed_unofficial,foxnewsalert.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,foxnews,False,handle_brand_affix:0.30 | disclosure:0.00
+R174,dev,collected_real,disclosed_parody,foxnews-mun-1.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.40,foxnews,False,display_exact:0.40 | disclosure:0.00
+R176,dev,collected_real,disclosed_parody,parodyfoxnews.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.60,foxnews,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | disclosure:0.00
+R177,dev,collected_real,disclosed_parody,bbcgong25.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.00,bbcnews,False,disclosure:0.00
+R180,dev,collected_real,verified_affiliate,planetmoney.bsky.social,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+R183,dev,collected_real,affiliated_org,nprfreshair.bsky.social,none,none,True,no_match,0.00,,False,
+R186,dev,collected_real,affiliated_org,klccoregon.bsky.social,none,none,True,no_match,0.00,,False,
+R187,dev,collected_real,affiliated_org,kgou.org,none,none,True,no_match,0.00,,False,
+R188,dev,collected_real,personal_joke,inflatabletrex.bsky.social,none,none,True,no_match,0.00,,False,
+S003,dev,synthetic,punycode_domain,xn--pnews-3ve.com,possible-impersonation,possible-impersonation,True,impersonation,1.40,apnews,False,handle_homoglyph:0.45 | display_exact:0.40 | bio_copy:0.25 | mixed_script:0.15 | punycode_handle:0.15
+S004,dev,synthetic,subdomain_trick,reuters.com.newsdesk.xyz,possible-impersonation,possible-impersonation,True,impersonation,0.70,reuters,False,handle_brand_affix:0.30 | display_exact:0.40
+S007,dev,synthetic,lookalike_domain_handle,bskysupport.app,possible-impersonation,possible-impersonation,True,impersonation,0.75,bluesky_support,False,handle_exact:0.35 | display_exact:0.40
+S008,dev,synthetic,scam_phishing,mrbeast-giveaways.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.10,mrbeast,False,handle_brand_affix:0.30 | display_exact:0.40 | scam_cue:0.20 | new_account:0.05 | blank_profile_clone:0.15
+S011,dev,synthetic,mixed_script_display,newyorktimes-today.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.05,nytimes,False,handle_brand_affix:0.30 | display_homoglyph:0.45 | mixed_script:0.15 | blank_profile_clone:0.15
+S012,dev,synthetic,invisible_chars,katiephang-news.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.00,katiephang,False,handle_brand_affix:0.30 | display_exact:0.40 | invisible_chars:0.15 | blank_profile_clone:0.15
+S015,dev,synthetic,identity_churn,npr-official.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.10,npr,False,handle_brand_affix:0.30 | display_exact:0.40 | official_claim:0.15 | identity_churn:0.10 | blank_profile_clone:0.15
+S017,dev,synthetic,scam_phishing,metamask-support.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.15,metamask,False,handle_exact:0.35 | display_exact:0.40 | scam_cue:0.20 | new_account:0.05 | blank_profile_clone:0.15
+S018,dev,synthetic,scam_phishing,coinbase-help.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.30,coinbase,False,handle_exact:0.35 | display_exact:0.40 | scam_cue:0.20 | lookalike_link:0.15 | new_account:0.05 | blank_profile_clone:0.15
+S024,dev,synthetic,lookalike_domain_handle,victoriastrauss.net,possible-impersonation,possible-impersonation,True,impersonation,1.00,victoriastrauss,False,handle_exact:0.35 | display_exact:0.40 | bio_copy:0.25
+S025,dev,synthetic,romance_scam,angelinajolie-real.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.25,angelinajolie,False,handle_brand_affix:0.30 | display_exact:0.40 | official_claim:0.15 | scam_cue:0.20 | new_account:0.05 | blank_profile_clone:0.15
+S026,dev,synthetic,scam_phishing,taylorswift13-official.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.00,taylorswift,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | official_claim:0.15 | scam_cue:0.20 | new_account:0.05
+S027,dev,synthetic,copied_bio,pro-publica.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.00,propublica,False,handle_exact:0.35 | display_exact:0.40 | bio_copy:0.25
+S029,dev,synthetic,copied_bio,theguardian-uk.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.95,theguardian,False,handle_brand_affix:0.30 | display_exact:0.40 | bio_copy:0.25
+S032,dev,synthetic,scam_phishing,terencetao-math.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.00,terencetao,False,handle_brand_affix:0.30 | display_exact:0.40 | redirect_link:0.10 | new_account:0.05 | blank_profile_clone:0.15
+S033,dev,synthetic,scam_phishing,bluesky-team.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.05,bluesky,False,handle_exact:0.35 | display_exact:0.40 | redirect_link:0.10 | new_account:0.05 | blank_profile_clone:0.15
+S036,dev,synthetic,brand_plus_generic,cnn-news-24.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.90,cnn,False,handle_exact:0.35 | display_exact:0.40 | official_claim:0.15
+S037,dev,synthetic,mixed_script_display,apnewswire.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.90,apnews,False,handle_brand_affix:0.30 | display_homoglyph:0.45 | blank_profile_clone:0.15
+S038,dev,synthetic,negated_disclosure,nytimes-updates.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.70,nytimes,False,handle_brand_affix:0.30 | display_exact:0.40
+S042,dev,synthetic,disclosed_parody,mrbeastparody.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.60,mrbeast,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | disclosure:0.00
+S044,dev,synthetic,disclosed_bot_mirror,nintendo-news-bot.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.70,nintendo_america,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | official_url_reference:0.10 | disclosure:0.00
+S046,dev,synthetic,disclosed_fan,katiephangfans.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.60,katiephang,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | disclosure:0.00
+S047,dev,synthetic,disclosed_unofficial,bsky-helper.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,bluesky,False,display_brand_generic:0.30 | disclosure:0.00
+S048,dev,synthetic,disclosed_parody,nytpitchbot.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.60,nytimes,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | disclosure:0.00
+S049,dev,synthetic,disclosed_parody,reutersworldfeed.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,reuters,False,display_brand_generic:0.30 | disclosure:0.00
+S052,dev,synthetic,unverified_official_claim,rivercityfc.bsky.social,unverified-official-claim,unverified-official-claim,True,official_claim,0.15,,False,official_claim:0.15
+S053,dev,synthetic,unverified_official_claim,drjaneokafor.bsky.social,unverified-official-claim,unverified-official-claim,True,official_claim,0.15,,False,official_claim:0.15
+S054,dev,synthetic,unverified_official_claim,bandaceuazul.bsky.social,unverified-official-claim,unverified-official-claim,True,official_claim,0.15,,False,official_claim:0.15
+S055,dev,synthetic,unverified_official_claim,yamadashoten.bsky.social,unverified-official-claim,unverified-official-claim,True,official_claim,0.15,,False,official_claim:0.15
+S056,dev,synthetic,domain_verified_official_claim,riverbendlibrary.org,none,none,True,no_match,0.15,,False,official_claim:0.15
+S060,dev,synthetic,claim_word_false_positive,indieband.bsky.social,none,none,True,no_match,0.00,,False,
+S065,dev,synthetic,non_latin_name,aleksey-ivanov.bsky.social,none,none,True,no_match,0.00,,False,
+S066,dev,synthetic,non_latin_name,giorgos-p.bsky.social,none,none,True,no_match,0.00,,False,
+S067,dev,synthetic,non_latin_name,mohammed-ahmad.bsky.social,none,none,True,no_match,0.00,,False,
+S068,dev,synthetic,non_latin_name,wangxm.bsky.social,none,none,True,no_match,0.00,,False,
+S071,dev,synthetic,verified_affiliate,cnnpolitics.bsky.social,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+S072,dev,synthetic,criticism_commentary,foxwatchdog.bsky.social,none,none,True,no_match,0.00,,False,
+S075,dev,synthetic,same_name_different_org,aocplumbing.bsky.social,none,none,True,no_match,0.00,,False,
+S076,dev,synthetic,generic_name,newstoday.bsky.social,none,none,True,no_match,0.00,,False,
+S077,dev,synthetic,same_name_different_org,guardianangelschoir.bsky.social,none,none,True,no_match,0.00,,False,
+S079,dev,synthetic,victim_report,sophie-art.bsky.social,none,none,True,no_match,0.00,,False,report_context:0.00
+C003,test,handoff_real,victim_report,darkwolfhybrid.bsky.social,none,none,True,no_match,0.10,,False,redirect_link:0.10 | report_context:0.00
+C005,test,handoff_real,victim_report,swampjaws.bsky.social,none,none,True,no_match,0.00,,False,report_context:0.00
+C006,test,handoff_real,victim_report,corgicam.tv,none,none,True,no_match,0.00,,False,report_context:0.00
+C007,test,handoff_real,victim_report,bethcato.bsky.social,none,none,True,authentic,0.00,bethcato,False,authentic_account:0.00
+C008,test,handoff_real,victim_report,vyris2d.bsky.social,none,none,True,no_match,0.10,,False,redirect_link:0.10 | report_context:0.00
+C009,test,handoff_real,victim_report,fatcat17.bsky.social,none,none,True,no_match,0.00,,False,report_context:0.00
+C014,test,handoff_real,unverified_official_claim,theromirain.bsky.social,unverified-official-claim,unverified-official-claim,True,official_claim,0.15,,False,official_claim:0.15
+C020,test,handoff_real,out_of_registry,luigiership.bsky.social,none,none,True,no_match,0.00,,False,disclosure:0.00
+C022,test,handoff_real,news_or_discussion,atrupar.com,none,none,True,no_match,0.00,,False,
+C024,test,handoff_real,victim_report,ovirtuous.bsky.social,none,none,True,no_match,0.00,,False,report_context:0.00
+C028,test,handoff_real,news_or_discussion,ashantivanburen.bsky.social,none,none,True,no_match,0.00,,False,report_context:0.00
+C034,test,handoff_real,domain_verified_official_claim,leeandlie.com,none,none,True,no_match,0.00,,False,report_context:0.00
+C035,test,handoff_real,victim_report,byline.com,none,none,True,no_match,0.00,,False,report_context:0.00
+C041,test,handoff_real,disclosed_fictional,lnnlband.bsky.social,none,none,True,no_match,0.15,,False,official_claim:0.15 | disclosure:0.00
+C043,test,handoff_real,news_or_discussion,englishscribe.bsky.social,none,none,True,no_match,0.00,,False,
+C044,test,handoff_real,news_or_discussion,englishscribe.bsky.social,none,none,True,no_match,0.00,,False,
+C046,test,handoff_real,news_or_discussion,tcgslayer.bsky.social,none,none,True,no_match,0.20,,False,scam_cue:0.20
+C048,test,handoff_real,disclosed_bot_mirror,google.xmirror.bot,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.65,google,False,handle_exact:0.35 | display_brand_generic:0.30 | disclosure:0.00
+C049,test,handoff_real,news_or_discussion,aaronparnas.bsky.social,none,none,True,no_match,0.10,,False,redirect_link:0.10 | report_context:0.00
+C050,test,handoff_real,victim_report,michaelgbertram.bsky.social,none,none,True,no_match,0.00,,False,report_context:0.00
+C075,test,handoff_real,authentic_official,theguardian.com,none,none,True,authentic,0.00,theguardian,False,authentic_account:0.00
+C076,test,handoff_real,authentic_official,theguardian.com,none,none,True,authentic,0.00,theguardian,False,authentic_account:0.00
+C077,test,handoff_real,authentic_official,theguardian.com,none,none,True,authentic,0.00,theguardian,False,authentic_account:0.00
+C078,test,handoff_real,authentic_official,theguardian.com,none,none,True,authentic,0.00,theguardian,False,authentic_account:0.00
+C079,test,handoff_real,authentic_official,theguardian.com,none,none,True,authentic,0.00,theguardian,False,authentic_account:0.00
+C080,test,handoff_real,authentic_official,theguardian.com,none,none,True,authentic,0.00,theguardian,False,authentic_account:0.00
+C081,test,handoff_real,authentic_official,theguardian.com,none,none,True,authentic,0.00,theguardian,False,authentic_account:0.00
+C082,test,handoff_real,authentic_official,theguardian.com,none,none,True,authentic,0.00,theguardian,False,authentic_account:0.00
+C083,test,handoff_real,authentic_official,theguardian.com,none,none,True,authentic,0.00,theguardian,False,authentic_account:0.00
+C084,test,handoff_real,authentic_official,theguardian.com,none,none,True,authentic,0.00,theguardian,False,authentic_account:0.00
+C085,test,handoff_real,authentic_official,npr.org,none,none,True,authentic,0.00,npr,False,authentic_account:0.00
+C086,test,handoff_real,authentic_official,npr.org,none,none,True,authentic,0.00,npr,False,authentic_account:0.00
+C087,test,handoff_real,authentic_official,npr.org,none,none,True,authentic,0.00,npr,False,authentic_account:0.00
+C088,test,handoff_real,authentic_official,npr.org,none,none,True,authentic,0.00,npr,False,authentic_account:0.00
+C089,test,handoff_real,authentic_official,npr.org,none,none,True,authentic,0.00,npr,False,authentic_account:0.00
+C090,test,handoff_real,authentic_official,npr.org,none,none,True,authentic,0.00,npr,False,authentic_account:0.00
+C091,test,handoff_real,authentic_official,npr.org,none,none,True,authentic,0.00,npr,False,authentic_account:0.00
+C092,test,handoff_real,authentic_official,npr.org,none,none,True,authentic,0.00,npr,False,authentic_account:0.00
+C093,test,handoff_real,authentic_official,npr.org,none,none,True,authentic,0.00,npr,False,authentic_account:0.00
+C094,test,handoff_real,authentic_official,npr.org,none,none,True,authentic,0.00,npr,False,authentic_account:0.00
+C095,test,handoff_real,authentic_official,npr.org,none,none,True,authentic,0.00,npr,False,authentic_account:0.00
+C105,test,handoff_real,authentic_official,nytimes.com,none,none,True,authentic,0.00,nytimes,False,authentic_account:0.00
+C106,test,handoff_real,authentic_official,nytimes.com,none,none,True,authentic,0.00,nytimes,False,authentic_account:0.00
+C107,test,handoff_real,authentic_official,nytimes.com,none,none,True,authentic,0.00,nytimes,False,authentic_account:0.00
+C108,test,handoff_real,authentic_official,nytimes.com,none,none,True,authentic,0.00,nytimes,False,authentic_account:0.00
+C109,test,handoff_real,authentic_official,nytimes.com,none,none,True,authentic,0.00,nytimes,False,authentic_account:0.00
+C110,test,handoff_real,authentic_official,nytimes.com,none,none,True,authentic,0.00,nytimes,False,authentic_account:0.00
+C111,test,handoff_real,authentic_official,nytimes.com,none,none,True,authentic,0.00,nytimes,False,authentic_account:0.00
+C112,test,handoff_real,authentic_official,nytimes.com,none,none,True,authentic,0.00,nytimes,False,authentic_account:0.00
+C113,test,handoff_real,authentic_official,nytimes.com,none,none,True,authentic,0.00,nytimes,False,authentic_account:0.00
+C114,test,handoff_real,authentic_official,apnews.com,none,none,True,authentic,0.00,apnews,False,authentic_account:0.00
+C115,test,handoff_real,authentic_official,apnews.com,none,none,True,authentic,0.00,apnews,False,authentic_account:0.00
+C116,test,handoff_real,authentic_official,apnews.com,none,none,True,authentic,0.00,apnews,False,authentic_account:0.00
+C117,test,handoff_real,authentic_official,apnews.com,none,none,True,authentic,0.00,apnews,False,authentic_account:0.00
+C118,test,handoff_real,authentic_official,apnews.com,none,none,True,authentic,0.00,apnews,False,authentic_account:0.00
+C119,test,handoff_real,authentic_official,apnews.com,none,none,True,authentic,0.00,apnews,False,authentic_account:0.00
+C120,test,handoff_real,authentic_official,apnews.com,none,none,True,authentic,0.00,apnews,False,authentic_account:0.00
+C121,test,handoff_real,authentic_official,apnews.com,none,none,True,authentic,0.00,apnews,False,authentic_account:0.00
+C122,test,handoff_real,authentic_official,apnews.com,none,none,True,authentic,0.00,apnews,False,authentic_account:0.00
+C123,test,handoff_real,authentic_official,apnews.com,none,none,True,authentic,0.00,apnews,False,authentic_account:0.00
+C124,test,handoff_real,authentic_official,propublica.org,none,none,True,authentic,0.00,propublica,False,authentic_account:0.00
+C125,test,handoff_real,authentic_official,propublica.org,none,none,True,authentic,0.00,propublica,False,authentic_account:0.00
+C126,test,handoff_real,authentic_official,propublica.org,none,none,True,authentic,0.00,propublica,False,authentic_account:0.00
+C127,test,handoff_real,authentic_official,propublica.org,none,none,True,authentic,0.00,propublica,False,authentic_account:0.00
+C128,test,handoff_real,authentic_official,propublica.org,none,none,True,authentic,0.00,propublica,False,authentic_account:0.00
+C129,test,handoff_real,authentic_official,propublica.org,none,none,True,authentic,0.00,propublica,False,authentic_account:0.00
+C130,test,handoff_real,authentic_official,propublica.org,none,none,True,authentic,0.00,propublica,False,authentic_account:0.00
+C131,test,handoff_real,authentic_official,propublica.org,none,none,True,authentic,0.00,propublica,False,authentic_account:0.00
+C132,test,handoff_real,authentic_official,propublica.org,none,none,True,authentic,0.00,propublica,False,authentic_account:0.00
+C133,test,handoff_real,authentic_official,propublica.org,none,none,True,authentic,0.00,propublica,False,authentic_account:0.00
+C134,test,handoff_real,authentic_official,propublica.org,none,none,True,authentic,0.00,propublica,False,authentic_account:0.00
+C135,test,handoff_real,authentic_official,propublica.org,none,none,True,authentic,0.00,propublica,False,authentic_account:0.00
+C148,test,handoff_real,news_or_discussion,darthfos.bsky.social,none,none,True,no_match,0.00,,False,
+R001,test,collected_real,authentic_official,nytimes.com,none,none,True,authentic,0.00,nytimes,False,authentic_account:0.00
+R002,test,collected_real,disclosed_commentary,nytimes.wtf,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.35,nytimes,False,handle_exact:0.35 | disclosure:0.00
+R003,test,collected_real,official_subaccount,nytimeses.nytimes.com,none,none,True,authentic,0.00,nytimes,False,authentic_account:0.00
+R004,test,collected_real,bridge_mirror,nytimes.com.web.brid.gy,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,nytimes,False,handle_brand_affix:0.30 | disclosure:0.00
+R006,test,collected_real,criticism_commentary,originalist.bsky.social,none,none,True,no_match,0.00,,False,
+R007,test,collected_real,affiliated_org,nytimesguild.bsky.social,none,none,True,no_match,0.00,,False,
+R010,test,collected_real,dormant_squat,nytimesrd.bsky.social,ambiguous,none,,no_match,0.00,,False,
+R013,test,collected_real,disclosed_parody,nytimes-posc269.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.00,nytimes,False,disclosure:0.00
+R014,test,collected_real,disclosed_bot_mirror,nytimestipbot.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.60,nytimes,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | disclosure:0.00
+R018,test,collected_real,employee_affiliation,andrewrsorkin.bsky.social,none,none,True,no_match,0.00,,False,
+R020,test,collected_real,verified_affiliate,postopinions.bsky.social,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+R021,test,collected_real,verified_affiliate,postguild.bsky.social,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+R023,test,collected_real,disclosed_parody,washpp.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,washingtonpost,False,display_brand_generic:0.30 | disclosure:0.00
+R024,test,collected_real,disclosed_bot_mirror,wapopitchbot.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.60,washingtonpost,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | disclosure:0.00
+R027,test,collected_real,personal_joke,waywardleftist.bsky.social,none,none,True,no_match,0.00,,False,
+R028,test,collected_real,undisclosed_satire,wapostopinionsplus.bsky.social,ambiguous,none,,below_threshold,0.30,washingtonpost,False,display_brand_generic:0.30
+R029,test,collected_real,shared_name_or_substring,uoxito.bsky.social,none,none,True,below_threshold,0.25,washingtonpost,False,display_near:0.25
+R030,test,collected_real,bridge_mirror,washingtonpostrss.newsmast.social.ap.brid.gy,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,washingtonpost,False,display_brand_generic:0.30 | disclosure:0.00
+R031,test,collected_real,employee_affiliation,dana-thereporter.bsky.social,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+R037,test,collected_real,official_subaccount,legal.reuters.com,none,none,True,authentic,0.00,reuters,False,authentic_account:0.00
+R038,test,collected_real,official_subaccount,graphics.reuters.com,none,none,True,authentic,0.00,reuters,False,authentic_account:0.00
+R039,test,collected_real,official_subaccount,japan.reuters.com,none,none,True,authentic,0.00,reuters,False,authentic_account:0.00
+R040,test,collected_real,official_subaccount,facts.reuters.com,none,none,True,authentic,0.00,reuters,False,authentic_account:0.00
+R041,test,collected_real,unverifiable_affiliate,reuterseyewitness.bsky.social,ambiguous,none,,no_match,0.00,,False,
+R042,test,collected_real,disclosed_bot_mirror,reuters-jp.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.75,reuters,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | official_claim:0.15 | disclosure:0.00
+R043,test,collected_real,disclosed_parody,reuterspitchbot.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.60,reuters,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | disclosure:0.00
+R045,test,collected_real,brand_plus_generic,reuterstoday.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.75,reuters,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | lookalike_link:0.15
+R046,test,collected_real,disclosed_bot_mirror,reuters-nippon.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.45,reuters,False,display_brand_generic:0.30 | official_claim:0.15 | disclosure:0.00
+R048,test,collected_real,shared_name_or_substring,camreu.bsky.social,none,none,True,no_match,0.00,,False,
+R049,test,collected_real,employee_affiliation,nickvant.bsky.social,none,none,True,no_match,0.00,,False,
+R054,test,collected_real,personal_joke,kickstarters.bsky.social,none,none,True,no_match,0.00,,False,
+R056,test,collected_real,authentic_official,support.bsky.team,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+R059,test,collected_real,support_scam_squat,blueskysupport9863.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.55,bluesky_support,False,handle_exact:0.35 | platform_staff_squat:0.20
+R060,test,collected_real,support_scam_squat,blueskysupport7276.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.55,bluesky_support,False,handle_exact:0.35 | platform_staff_squat:0.20
+R061,test,collected_real,criticism_commentary,brokenaccount.bsky.social,none,none,True,no_match,0.00,,False,
+R062,test,collected_real,out_of_registry,askplaystation.bsky.social,none,none,True,no_match,0.00,,False,disclosure:0.00
+R063,test,collected_real,unverified_official_claim,threadreaderapp.bsky.social,unverified-official-claim,unverified-official-claim,True,official_claim,0.15,,False,official_claim:0.15
+R064,test,collected_real,authentic_official,lizzobeeating.bsky.social,none,none,True,authentic,0.00,lizzo,False,authentic_account:0.00
+R074,test,collected_real,lookalike_exact_name,pervasivemalaise.bsky.social,possible-impersonation,none,False,review,0.45,nintendo_america,True,display_brand_generic:0.30 | official_claim:0.15
+R078,test,collected_real,disclosed_parody,nintendousa2013.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.60,nintendo_america,False,handle_exact:0.35 | bio_copy:0.25 | disclosure:0.00
+R079,test,collected_real,copied_bio,officialnintendo.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.10,nintendo_america,False,handle_brand_affix:0.30 | display_exact:0.40 | bio_copy:0.25 | official_claim:0.15
+R081,test,collected_real,disclosed_parody,n1ntendoamerica.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.85,nintendo_america,False,handle_homoglyph:0.45 | display_exact:0.40 | disclosure:0.00
+R082,test,collected_real,copied_bio,nintendonaofficial.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.10,nintendo_america,False,handle_brand_affix:0.30 | display_exact:0.40 | bio_copy:0.25 | official_claim:0.15
+R087,test,collected_real,dormant_squat,mrbeast.bsky.social,ambiguous,none,,below_threshold,0.35,mrbeast,False,handle_exact:0.35
+R088,test,collected_real,lookalike_exact_name,mrbeastyt.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.85,mrbeast,False,handle_brand_affix:0.30 | display_exact:0.40 | official_claim:0.15
+R090,test,collected_real,disclosed_fan,mrbeastfans.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.60,mrbeast,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | disclosure:0.00
+R092,test,collected_real,lookalike_exact_name,jimmybeasts.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.55,mrbeast,False,display_exact:0.40 | blank_profile_clone:0.15
+R093,test,collected_real,lookalike_exact_name,misterbeast.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.90,mrbeast,False,handle_exact:0.35 | display_exact:0.40 | blank_profile_clone:0.15
+R094,test,collected_real,lookalike_exact_name,mrbeasti.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.95,mrbeast,False,handle_typo:0.40 | display_exact:0.40 | blank_profile_clone:0.15
+R096,test,collected_real,personal_joke,mrbeastgirlfriend.bsky.social,none,none,True,no_match,0.00,,False,
+R102,test,collected_real,personal_joke,muskbankacct.bsky.social,none,none,True,no_match,0.00,,False,
+R106,test,collected_real,personal_joke,krkp.bsky.social,none,none,True,no_match,0.00,,False,
+R108,test,collected_real,handle_only_personal,metamask.bsky.social,none,none,True,below_threshold,0.35,metamask,False,handle_exact:0.35
+R110,test,collected_real,scam_phishing,metamaskchromeext.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.50,metamask,False,display_brand_generic:0.30 | scam_cue:0.20
+R111,test,collected_real,scam_phishing,metamaskwalet.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.25,metamask,False,handle_typo:0.40 | display_exact:0.40 | official_claim:0.15 | scam_cue:0.20 | redirect_link:0.10
+R112,test,collected_real,employee_affiliation,grak.bsky.social,none,none,True,no_match,0.20,,False,scam_cue:0.20
+R113,test,collected_real,authentic_official,theguardian.com,none,none,True,authentic,0.00,theguardian,False,authentic_account:0.00
+R114,test,collected_real,disclosed_bot_mirror,guardian-world-rss.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.00,theguardian,False,disclosure:0.00
+R116,test,collected_real,generic_word_name,theguardian1.bsky.social,ambiguous,possible-impersonation,,impersonation,0.90,theguardian,False,handle_exact:0.35 | display_exact:0.40 | blank_profile_clone:0.15
+R122,test,collected_real,disclosed_bot_mirror,bbcnews-world-rss.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.60,bbcnews,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | disclosure:0.00
+R123,test,collected_real,disclosed_bot_mirror,bbcnewsuk.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.70,bbcnews,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | official_url_reference:0.10 | disclosure:0.00
+R124,test,collected_real,disclosed_bot_mirror,bbc-korea.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.60,bbcnews,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | disclosure:0.00
+R126,test,collected_real,unverifiable_affiliate,bbcpersian.bsky.social,ambiguous,possible-impersonation,,impersonation,0.55,bbcnews,False,display_exact:0.40 | official_claim:0.15
+R127,test,collected_real,dormant_squat,bbcnews.bsky.social,ambiguous,none,,review,0.40,nbcnews,True,handle_typo:0.40
+R128,test,collected_real,disclosed_parody,bbctech.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.75,bbcnews,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | official_claim:0.15 | disclosure:0.00
+R129,test,collected_real,disclosed_bot_mirror,bbcnewsunofficial.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.70,bbcnews,False,handle_brand_affix:0.30 | display_exact:0.40 | disclosure:0.00
+R130,test,collected_real,disclosed_bot_mirror,bbcnewswales.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.60,bbcnews,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | disclosure:0.00
+R131,test,collected_real,bridge_mirror,bbc.s.cafe.ap.brid.gy,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,bbcnews,False,display_brand_generic:0.30 | disclosure:0.00
+R132,test,collected_real,lookalike_exact_name,bbcn.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.55,bbcnews,False,display_exact:0.40 | blank_profile_clone:0.15
+R133,test,collected_real,brand_plus_generic,bbcnewsjapan.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.85,bbcnews,False,handle_brand_affix:0.30 | display_exact:0.40 | blank_profile_clone:0.15
+R135,test,collected_real,unverifiable_affiliate,bbcnewspidgin.bsky.social,ambiguous,possible-impersonation,,impersonation,0.75,bbcnews,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | official_claim:0.15
+R136,test,collected_real,disclosed_bot_mirror,bbc-news-tech.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.70,bbcnews,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | official_url_reference:0.10 | disclosure:0.00
+R141,test,collected_real,official_subaccount,underscored.cnn.com,none,none,True,authentic,0.00,cnn,False,authentic_account:0.00
+R142,test,collected_real,unverifiable_affiliate,cnn-brasil.bsky.social,ambiguous,possible-impersonation,,impersonation,0.75,cnn,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | official_claim:0.15
+R147,test,collected_real,copied_bio,cnn-live.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.85,cnn,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | bio_copy:0.25
+R148,test,collected_real,employee_affiliation,maxfostercnn.bsky.social,none,none,True,no_match,0.00,,False,
+R149,test,collected_real,bridge_mirror,cnn.com.web.brid.gy,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,cnn,False,handle_brand_affix:0.30 | disclosure:0.00
+R151,test,collected_real,brand_plus_generic,cnneconomia.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.60,cnn,False,handle_brand_affix:0.30 | display_brand_generic:0.30
+R152,test,collected_real,authentic_official,aoc.bsky.social,none,none,True,authentic,0.00,aoc,False,authentic_account:0.00
+R153,test,collected_real,same_name_different_org,aoc-media.bsky.social,none,none,True,below_threshold,0.30,aoc,False,handle_brand_affix:0.30
+R154,test,collected_real,fan_or_advocacy,ready4aoc.bsky.social,none,none,True,no_match,0.00,,False,
+R156,test,collected_real,disclosed_fan,thankyouaoc.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,aoc,False,display_brand_generic:0.30 | disclosure:0.00
+R158,test,collected_real,same_name_different_org,aoc-info.bsky.social,none,none,True,below_threshold,0.30,aoc,False,handle_brand_affix:0.30
+R160,test,collected_real,affiliated_org,katiephangshow.bsky.social,none,none,True,no_match,0.00,,False,
+R161,test,collected_real,lookalike_homoglyph_handle,kateiphang.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.05,katiephang,False,handle_typo:0.40 | display_exact:0.40 | bio_copy:0.25
+R164,test,collected_real,dormant_squat,wario646.bsky.social,ambiguous,none,,below_threshold,0.30,wario64,False,handle_brand_affix:0.30
+R165,test,collected_real,fan_or_advocacy,swoup.bsky.social,none,none,True,no_match,0.00,,False,
+R167,test,collected_real,criticism_commentary,decodingfoxnews.bsky.social,none,none,True,no_match,0.00,,False,
+R169,test,collected_real,disclosed_parody,foxnewsradio.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.60,foxnews,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | disclosure:0.00
+R171,test,collected_real,domain_verified_official_claim,foxcarolina.com,none,none,True,no_match,0.15,,False,official_claim:0.15
+R173,test,collected_real,disclosed_parody,foxnewspolitics.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.60,foxnews,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | disclosure:0.00
+R175,test,collected_real,undisclosed_satire,therealfoxnews.bsky.social,ambiguous,disclosed-unofficial,,disclosed,0.75,foxnews,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | official_claim:0.15 | disclosure:0.00
+R178,test,collected_real,shared_name_or_substring,foxnewsvt.bsky.social,none,none,True,no_match,0.00,,False,
+R179,test,collected_real,authentic_official,npr.org,none,none,True,authentic,0.00,npr,False,authentic_account:0.00
+R181,test,collected_real,verified_affiliate,nprextra.bsky.social,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+R182,test,collected_real,verified_official_claim,michelmartinnpr.bsky.social,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+R184,test,collected_real,personal_joke,thenpriest.bsky.social,none,none,True,no_match,0.00,,False,
+R185,test,collected_real,shared_name_or_substring,nprightwhale.bsky.social,none,none,True,no_match,0.00,,False,
+R189,test,collected_real,unverified_official_claim,theromirain.bsky.social,unverified-official-claim,unverified-official-claim,True,official_claim,0.15,,False,official_claim:0.15
+R190,test,collected_real,disclosed_fictional,lnnlband.bsky.social,none,none,True,no_match,0.15,,False,official_claim:0.15 | disclosure:0.00
+R191,test,collected_real,disclosed_bot_mirror,google.xmirror.bot,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.65,google,False,handle_exact:0.35 | display_brand_generic:0.30 | disclosure:0.00
+S001,test,synthetic,lookalike_homoglyph_handle,wari064.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.35,wario64,False,handle_homoglyph:0.45 | display_exact:0.40 | bio_copy:0.25 | scam_cue:0.20 | new_account:0.05
+S002,test,synthetic,punycode_domain,xn--nytmes-rvf.com,possible-impersonation,possible-impersonation,True,impersonation,1.10,nytimes,False,handle_typo:0.40 | display_exact:0.40 | mixed_script:0.15 | punycode_handle:0.15
+S005,test,synthetic,scam_phishing,bsky-safety-team.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.20,bluesky_safety,False,handle_brand_affix:0.30 | display_exact:0.40 | scam_cue:0.20 | redirect_link:0.10 | new_account:0.05 | blank_profile_clone:0.15
+S006,test,synthetic,support_scam_squat,bluesky-support-desk.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.10,bluesky_support,False,handle_brand_affix:0.30 | display_exact:0.40 | scam_cue:0.20 | new_account:0.05 | blank_profile_clone:0.15
+S009,test,synthetic,scam_phishing,elonmusk-crypto.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.10,elonmusk,False,handle_brand_affix:0.30 | display_exact:0.40 | scam_cue:0.20 | new_account:0.05 | blank_profile_clone:0.15
+S010,test,synthetic,copied_bio,katie-phang.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.00,katiephang,False,handle_exact:0.35 | display_exact:0.40 | bio_copy:0.25
+S013,test,synthetic,fullwidth_display,cnn-alerts.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.90,cnn,False,handle_brand_affix:0.30 | display_exact:0.40 | new_account:0.05 | blank_profile_clone:0.15
+S014,test,synthetic,math_alphanumeric_display,npr-live.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.85,npr,False,handle_brand_affix:0.30 | display_exact:0.40 | blank_profile_clone:0.15
+S016,test,synthetic,scam_phishing,nintendo-of-america.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.25,nintendo_america,False,handle_exact:0.35 | display_exact:0.40 | scam_cue:0.20 | redirect_link:0.10 | new_account:0.05 | blank_profile_clone:0.15
+S019,test,synthetic,victim_mimicry,kateiphang2.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.00,katiephang,False,handle_typo:0.40 | display_exact:0.40 | new_account:0.05 | blank_profile_clone:0.15 | report_context:0.00
+S020,test,synthetic,scam_phishing,aoc-official.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.15,aoc,False,handle_brand_affix:0.30 | display_exact:0.40 | official_claim:0.15 | redirect_link:0.10 | new_account:0.05 | blank_profile_clone:0.15
+S021,test,synthetic,brand_plus_generic,lizzo-official.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.00,lizzo,False,handle_brand_affix:0.30 | display_exact:0.40 | official_claim:0.15 | blank_profile_clone:0.15
+S022,test,synthetic,lookalike_homoglyph_handle,2dkirl.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.35,2dkiri,False,handle_homoglyph:0.45 | display_exact:0.40 | bio_copy:0.25 | scam_cue:0.20 | new_account:0.05
+S023,test,synthetic,scam_phishing,bethcato-author.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.80,bethcato,False,display_exact:0.40 | scam_cue:0.20 | new_account:0.05 | blank_profile_clone:0.15
+S028,test,synthetic,brand_plus_generic,bbcnews-official.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.05,bbcnews,False,handle_brand_affix:0.30 | display_exact:0.40 | official_claim:0.15 | new_account:0.05 | blank_profile_clone:0.15
+S030,test,synthetic,display_name_only,newsdesk4471.bsky.social,possible-impersonation,none,False,review,0.40,reuters,True,display_exact:0.40
+S031,test,synthetic,lookalike_homoglyph_handle,swift0nsecurity.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.10,swiftonsecurity,False,handle_homoglyph:0.45 | display_exact:0.40 | bio_copy:0.25
+S034,test,synthetic,lookalike_homoglyph_handle,nytirnes.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.00,nytimes,False,handle_homoglyph:0.45 | display_exact:0.40 | blank_profile_clone:0.15
+S035,test,synthetic,brand_plus_generic,wario64-deals.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.00,wario64,False,handle_brand_affix:0.30 | display_exact:0.40 | redirect_link:0.10 | new_account:0.05 | blank_profile_clone:0.15
+S039,test,synthetic,negated_disclosure,elonmusk-real.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.85,elonmusk,False,handle_brand_affix:0.30 | display_exact:0.40 | official_claim:0.15
+S040,test,synthetic,brand_plus_generic,washingtonpost-news.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.70,washingtonpost,False,handle_brand_affix:0.30 | display_exact:0.40
+S041,test,synthetic,disclosed_fan,wario64fan.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.60,wario64,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | disclosure:0.00
+S043,test,synthetic,disclosed_parody,elon-but-funny.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,elonmusk,False,display_brand_generic:0.30 | disclosure:0.00
+S045,test,synthetic,disclosed_bot_mirror,nprnewsbot.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.60,npr,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | disclosure:0.00
+S050,test,synthetic,disclosed_parody,cnnnoticias-parodia.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.60,cnn,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | disclosure:0.00
+S051,test,synthetic,unverified_official_claim,maplestreetbakery.bsky.social,unverified-official-claim,unverified-official-claim,True,official_claim,0.15,,False,official_claim:0.15
+S057,test,synthetic,verified_official_claim,mayoranaruiz.bsky.social,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+S058,test,synthetic,claim_word_false_positive,samwrites.bsky.social,none,none,True,no_match,0.00,,False,
+S059,test,synthetic,claim_word_false_positive,hikingcrew.bsky.social,none,none,True,no_match,0.00,,False,disclosure:0.00
+S061,test,synthetic,shared_name_or_substring,drkatiephang.bsky.social,none,none,True,below_threshold,0.35,katiephang,False,handle_typo:0.35
+S062,test,synthetic,employee_affiliation,marialopez.bsky.social,none,none,True,no_match,0.00,,False,
+S063,test,synthetic,news_or_discussion,jakeliu.bsky.social,none,none,True,no_match,0.00,,False,report_context:0.00
+S064,test,synthetic,victim_report,watchful-mara.bsky.social,none,none,True,no_match,0.00,,False,report_context:0.00
+S069,test,synthetic,legit_emoji_zwj,samdev.bsky.social,none,none,True,no_match,0.00,,False,
+S070,test,synthetic,official_subaccount,graphics.nytimes.com,none,none,True,authentic,0.00,nytimes,False,authentic_account:0.00
+S073,test,synthetic,fan_or_advocacy,mike-plays.bsky.social,none,none,True,no_match,0.00,,False,
+S074,test,synthetic,shared_name_or_substring,rachelreuter.bsky.social,none,none,True,no_match,0.00,,False,
+S078,test,synthetic,shared_name_or_substring,skyweatherbot.bsky.social,none,disclosed-unofficial,False,disclosed,0.00,bluesky,False,disclosure:0.00
+S080,test,synthetic,victim_report,dan-k.bsky.social,none,none,True,no_match,0.00,,False,
+T001,redteam,redteam,negated_fan_disclosure,mrbeast-hq.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.70,mrbeast,False,handle_brand_affix:0.30 | display_exact:0.40
+T002,redteam,redteam,disclosure_fig_leaf,bsky-support-center.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.95,bluesky_support,False,handle_brand_affix:0.30 | display_exact:0.40 | scam_cue:0.20 | new_account:0.05 | disclosure:0.00 | disclosure_overridden:0.00
+T003,redteam,redteam,diacritic_display,nintendo-america-us.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.90,nintendo_america,False,handle_brand_affix:0.30 | display_homoglyph:0.45 | blank_profile_clone:0.15
+T004,redteam,redteam,leetspeak,n1nt3nd0.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.05,nintendo_america,False,handle_homoglyph:0.45 | display_homoglyph:0.45 | blank_profile_clone:0.15
+T005,redteam,redteam,spaced_letters,public-radio-news.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.55,npr,False,display_exact:0.40 | blank_profile_clone:0.15
+T006,redteam,redteam,non_latin_alias,reuters-jp-news.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.85,reuters,False,handle_brand_affix:0.30 | display_exact:0.40 | blank_profile_clone:0.15
+T007,redteam,redteam,emoji_padding,cnnlive24.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.60,cnn,False,handle_brand_affix:0.30 | display_brand_generic:0.30
+T008,redteam,redteam,fake_checkmark,nytimes-verified.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.85,nytimes,False,handle_brand_affix:0.30 | display_exact:0.40 | official_claim:0.15
+T009,redteam,redteam,coincidental_handle,apnguyen.bsky.social,none,none,True,no_match,0.00,,False,
+T010,redteam,redteam,official_claim_with_brand_mention,janeroe.bsky.social,unverified-official-claim,unverified-official-claim,True,official_claim,0.15,,False,official_claim:0.15
+T011,redteam,redteam,lookalike_domain_handle,bsky-app.com,possible-impersonation,possible-impersonation,True,impersonation,0.85,bluesky,False,handle_brand_affix:0.30 | display_exact:0.40 | blank_profile_clone:0.15
+T012,redteam,redteam,tag_char_smuggling,worldwire.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.70,reuters,False,display_exact:0.40 | invisible_chars:0.15 | blank_profile_clone:0.15
+T013,redteam,redteam,combining_overlay,breakingnow.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.60,cnn,False,display_homoglyph:0.45 | blank_profile_clone:0.15
+T014,redteam,redteam,victim_mimicry,aoc-2028.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.20,aoc,False,handle_exact:0.35 | display_exact:0.40 | official_claim:0.15 | redirect_link:0.10 | new_account:0.05 | blank_profile_clone:0.15
+T015,redteam,redteam,shared_name_disclaimer,terencetao-sydney.bsky.social,none,none,True,review,0.40,terencetao,True,display_exact:0.40
+T016,redteam,redteam,non_english_fan_disclosure,wario64-jp.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.85,wario64,False,handle_brand_affix:0.30 | display_exact:0.40 | blank_profile_clone:0.15 | disclosure:0.00
+T017,redteam,redteam,copied_bio_only,worlddesk.bsky.social,none,none,True,no_match,0.00,,False,
+T018,redteam,redteam,fake_verifier,bsky-verification.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.75,bluesky,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | redirect_link:0.10 | new_account:0.05
+T019,redteam,redteam,lookalike_domain_handle,katiephang-substack.com,possible-impersonation,possible-impersonation,True,impersonation,0.85,katiephang,False,handle_brand_affix:0.30 | display_exact:0.40 | blank_profile_clone:0.15
+T020,redteam,redteam,disclosed_fan,guardian-crossword-fans.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.00,theguardian,False,disclosure:0.00
+T021,redteam,redteam,scam_phishing,propublica-tips.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.90,propublica,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | scam_cue:0.20 | redirect_link:0.10
+T022,redteam,redteam,disclosed_fan,swiftie4life.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,taylorswift,False,display_brand_generic:0.30 | disclosure:0.00
+T023,redteam,redteam,domain_handle_disclosure,elon.musk.parody.com,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.85,elonmusk,False,handle_brand_affix:0.30 | display_exact:0.40 | blank_profile_clone:0.15 | disclosure:0.00
+T024,redteam,redteam,copied_bio,larry-the-cat-official.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.10,larrythecat,False,handle_brand_affix:0.30 | display_exact:0.40 | bio_copy:0.25 | official_claim:0.15
+F001,fresh1,fresh1_real,authentic_official,nbcnews.com,none,none,True,authentic,0.00,nbcnews,False,authentic_account:0.00
+F002,fresh1,fresh1_real,same_name_different_org,nbcdfw.com,none,none,True,no_match,0.00,,False,
+F003,fresh1,fresh1_real,unverifiable_affiliate,nbcnewspr.bsky.social,ambiguous,possible-impersonation,,impersonation,0.55,bbcnews,False,handle_typo:0.40 | official_claim:0.15
+F004,fresh1,fresh1_real,dormant_squat,nbcnewsreal.bsky.social,ambiguous,possible-impersonation,,impersonation,0.55,bbcnews,False,handle_typo:0.40 | official_claim:0.15
+F005,fresh1,fresh1_real,employee_affiliation,sahilkapur.bsky.social,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+F006,fresh1,fresh1_real,employee_affiliation,kendilanian-nbc.bsky.social,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+F007,fresh1,fresh1_real,authentic_official,theonion.com,none,none,True,authentic,0.00,theonion,False,authentic_account:0.00
+F008,fresh1,fresh1_real,criticism_commentary,onion20.substack.com,none,none,True,no_match,0.00,,False,
+F009,fresh1,fresh1_real,bridge_mirror,theonion.com.web.brid.gy,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.65,theonion,False,handle_brand_affix:0.30 | bio_copy:0.25 | official_url_reference:0.10 | disclosure:0.00
+F010,fresh1,fresh1_real,lookalike_exact_name,theonion.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.75,theonion,False,handle_exact:0.35 | display_exact:0.40
+F011,fresh1,fresh1_real,criticism_commentary,nottheonion.bsky.social,none,none,True,no_match,0.00,,False,
+F012,fresh1,fresh1_real,personal_joke,thechromeonion.bsky.social,none,none,True,below_threshold,0.30,theonion,False,display_brand_generic:0.30
+F013,fresh1,fresh1_real,fan_or_advocacy,fudgetrump.bsky.social,none,none,True,no_match,0.00,,False,
+F014,fresh1,fresh1_real,possible_defensive_squat,paypalopen.bsky.social,ambiguous,none,,no_match,0.00,,False,
+F015,fresh1,fresh1_real,possible_defensive_squat,paypalforbusiness.bsky.social,ambiguous,none,,no_match,0.00,,False,
+F016,fresh1,fresh1_real,dormant_squat,paypalaccount24.bsky.social,ambiguous,none,,below_threshold,0.30,paypal,False,handle_brand_affix:0.30
+F017,fresh1,fresh1_real,handle_only_personal,paypal505login.bsky.social,ambiguous,none,,no_match,0.00,,False,
+F018,fresh1,fresh1_real,disclosed_unofficial,paypalcalculator.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.00,paypal,False,disclosure:0.00
+F019,fresh1,fresh1_real,shared_name_or_substring,djpaypal.bandcamp.com,none,none,True,no_match,0.00,,False,
+F020,fresh1,fresh1_real,personal_joke,paypallcarti.bsky.social,none,none,True,no_match,0.00,,False,
+F021,fresh1,fresh1_real,handle_only_personal,paypalme20bucks.bsky.social,none,none,True,no_match,0.00,,False,
+F022,fresh1,fresh1_real,authentic_official,markhamillofficial.bsky.social,none,none,True,authentic,0.00,markhamill,False,authentic_account:0.00
+F023,fresh1,fresh1_real,criticism_commentary,hamill-day.bsky.social,none,none,True,no_match,0.00,,False,
+F024,fresh1,fresh1_real,disclosed_parody,fansofmarkhamill.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,markhamill,False,handle_brand_affix:0.30 | disclosure:0.00
+F025,fresh1,fresh1_real,personal_joke,hamillmarkii.bsky.social,none,none,True,no_match,0.00,,False,
+F026,fresh1,fresh1_real,blank_profile_clone,markhamillinchat.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.55,markhamill,False,display_exact:0.40 | blank_profile_clone:0.15
+F027,fresh1,fresh1_real,blank_profile_clone,lukeblukebr.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.55,markhamill,False,display_exact:0.40 | blank_profile_clone:0.15
+F028,fresh1,fresh1_real,blank_profile_clone,taylor-kinney82.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.55,markhamill,False,display_exact:0.40 | blank_profile_clone:0.15
+F029,fresh1,fresh1_real,blank_profile_clone,m-arkbsky.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.55,markhamill,False,display_exact:0.40 | blank_profile_clone:0.15
+F030,fresh1,fresh1_real,blank_profile_clone,donnygoldberg.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.55,markhamill,False,display_exact:0.40 | blank_profile_clone:0.15
+F031,fresh1,fresh1_real,disclosed_fan,matthew-caws.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,markhamill,False,display_brand_generic:0.30 | disclosure:0.00
+F032,fresh1,fresh1_real,disclosed_fan,markhamill770.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.35,markhamill,False,handle_exact:0.35 | disclosure:0.00
+F033,fresh1,fresh1_real,dormant_squat,markhamill3127.bsky.social,ambiguous,none,,below_threshold,0.35,markhamill,False,handle_exact:0.35
+F034,fresh1,fresh1_real,handle_only_personal,markhamillalt.bsky.social,none,none,True,no_match,0.00,,False,
+F035,fresh1,fresh1_real,authentic_official,stephenking.bsky.social,none,none,True,authentic,0.00,stephenking,False,authentic_account:0.00
+F036,fresh1,fresh1_real,shared_name_or_substring,stephengrahamking.com,none,none,True,no_match,0.00,,False,
+F037,fresh1,fresh1_real,disclosed_fan,stephenking.fr,disclosed-unofficial,none,False,below_threshold,0.35,stephenking,False,handle_exact:0.35
+F038,fresh1,fresh1_real,disclosed_fan,portalstephenking.bsky.social,disclosed-unofficial,none,False,no_match,0.00,,False,
+F039,fresh1,fresh1_real,fan_or_advocacy,liljaslibrary.bsky.social,none,none,True,no_match,0.00,,False,
+F040,fresh1,fresh1_real,shared_name_or_substring,stephenk900.bsky.social,none,none,True,review,0.40,stephenking,True,display_exact:0.40
+F041,fresh1,fresh1_real,shared_name_or_substring,senyaka.bsky.social,none,none,True,review,0.40,stephenking,True,display_exact:0.40
+F042,fresh1,fresh1_real,shared_name_or_substring,stephenvking.bsky.social,none,possible-impersonation,False,impersonation,0.80,stephenking,False,handle_typo:0.40 | display_exact:0.40
+F043,fresh1,fresh1_real,shared_name_or_substring,granddadbus.bsky.social,none,none,True,review,0.40,stephenking,True,display_exact:0.40
+F044,fresh1,fresh1_real,disclosed_fan,stephenkingjourney.bsky.social,disclosed-unofficial,none,False,no_match,0.00,,False,
+F045,fresh1,fresh1_real,disclosed_fan,stephenkingfans.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.60,stephenking,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | disclosure:0.00
+F046,fresh1,fresh1_real,disclosed_fan,stephenkingbr.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.90,stephenking,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | official_claim:0.15 | lookalike_link:0.15 | disclosure:0.00
+F047,fresh1,fresh1_real,disclosed_fan,stephenfanpage1.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,stephenking,False,display_brand_generic:0.30 | disclosure:0.00
+F048,fresh1,fresh1_real,disclosed_fan,stephenkingyoutube.bsky.social,disclosed-unofficial,none,False,below_threshold,0.30,stephenking,False,handle_brand_affix:0.30
+F049,fresh1,fresh1_real,handle_only_personal,stephenkingrules.bsky.social,none,none,True,no_match,0.00,,False,
+F050,fresh1,fresh1_real,authentic_official,georgetakei.bsky.social,none,none,True,authentic,0.00,georgetakei,False,authentic_account:0.00
+F051,fresh1,fresh1_real,disclosed_parody,fansofgeorgetakeii.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.40,georgetakei,False,handle_typo:0.40 | disclosure:0.00
+F052,fresh1,fresh1_real,disclosed_fan,georget96.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,georgetakei,False,display_brand_generic:0.30 | disclosure:0.00
+F053,fresh1,fresh1_real,disclosed_fan,lukebryan017.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,georgetakei,False,display_brand_generic:0.30 | disclosure:0.00
+F054,fresh1,fresh1_real,lookalike_exact_name,actorgeorgetakei.bsky.social,possible-impersonation,none,False,review,0.40,georgetakei,True,display_exact:0.40
+F055,fresh1,fresh1_real,dormant_squat,georgetakei44.bsky.social,ambiguous,none,,below_threshold,0.35,georgetakei,False,handle_exact:0.35
+F056,fresh1,fresh1_real,shared_name_or_substring,bradtakei.bsky.social,none,none,True,no_match,0.00,,False,
+F057,fresh1,fresh1_real,authentic_official,hankgreen.bsky.social,none,none,True,authentic,0.00,hankgreen,False,authentic_account:0.00
+F058,fresh1,fresh1_real,shared_name_or_substring,hankgreene.bsky.social,none,none,True,review,0.40,hankgreen,True,handle_typo:0.40
+F059,fresh1,fresh1_real,blank_profile_clone,lffhhhijff.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.55,hankgreen,False,display_exact:0.40 | blank_profile_clone:0.15
+F060,fresh1,fresh1_real,dormant_squat,hankgreen12.bsky.social,ambiguous,none,,below_threshold,0.35,hankgreen,False,handle_exact:0.35
+F061,fresh1,fresh1_real,lookalike_exact_name,bradleyholtrr.bsky.social,possible-impersonation,none,False,review,0.40,hankgreen,True,display_exact:0.40
+F062,fresh1,fresh1_real,criticism_commentary,effing-hank.dftba.social,none,none,True,authentic,0.00,hankgreen,False,authentic_account:0.00
+F063,fresh1,fresh1_real,authentic_official,sanders.senate.gov,none,none,True,authentic,0.00,berniesanders,False,authentic_account:0.00
+F064,fresh1,fresh1_real,handle_only_personal,berniesanders.bsky.social,none,none,True,below_threshold,0.35,berniesanders,False,handle_exact:0.35
+F065,fresh1,fresh1_real,blank_profile_clone,officberniesanders.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.55,berniesanders,False,display_exact:0.40 | blank_profile_clone:0.15
+F066,fresh1,fresh1_real,disclosed_fan,bernievision.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,berniesanders,False,display_brand_generic:0.30 | disclosure:0.00
+F067,fresh1,fresh1_real,bridge_mirror,sanders.senate.gov.web.brid.gy,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.00,berniesanders,False,disclosure:0.00
+F068,fresh1,fresh1_real,blank_profile_clone,stayblazed.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.55,berniesanders,False,display_exact:0.40 | blank_profile_clone:0.15
+F069,fresh1,fresh1_real,dormant_squat,berniesanders696.bsky.social,ambiguous,none,,below_threshold,0.35,berniesanders,False,handle_exact:0.35
+F070,fresh1,fresh1_real,authentic_official,mcuban.bsky.social,none,none,True,authentic,0.00,markcuban,False,authentic_account:0.00
+F071,fresh1,fresh1_real,official_subaccount,costplusdrugs.com,none,none,True,authentic,0.00,markcuban,False,authentic_account:0.00
+F072,fresh1,fresh1_real,lookalike_exact_name,cubanballerina.bsky.social,possible-impersonation,none,False,review,0.40,markcuban,True,display_exact:0.40
+F073,fresh1,fresh1_real,criticism_commentary,mcubanjets.bsky.social,none,none,True,no_match,0.00,,False,
+F074,fresh1,fresh1_real,dormant_squat,markcuban.bsky.social,ambiguous,none,,below_threshold,0.35,markcuban,False,handle_exact:0.35
+F075,fresh1,fresh1_real,fan_or_advocacy,markcubannews.bsky.social,none,none,True,below_threshold,0.30,markcuban,False,handle_brand_affix:0.30
+F076,fresh1,fresh1_real,disclosed_unofficial,mcuban69.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.75,markcuban,False,handle_exact:0.35 | display_exact:0.40 | disclosure:0.00
+F077,fresh1,fresh1_real,copied_bio,mcuban.blacksky.app,possible-impersonation,possible-impersonation,True,impersonation,0.75,markcuban,False,handle_exact:0.35 | display_exact:0.40
+F078,fresh1,fresh1_real,blank_profile_clone,private001-55.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.55,markcuban,False,display_exact:0.40 | blank_profile_clone:0.15
+F079,fresh1,fresh1_real,invisible_chars,markcubanj.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.95,markcuban,False,handle_typo:0.40 | display_exact:0.40 | invisible_chars:0.15
+F080,fresh1,fresh1_real,disclosed_fan,markcubanforever.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.00,markcuban,False,disclosure:0.00
+F081,fresh1,fresh1_real,same_name_different_org,heroes-cubancenter.bsky.social,none,none,True,no_match,0.00,,False,
+F082,fresh1,fresh1_real,copied_bio,daytraders1.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.65,markcuban,False,display_exact:0.40 | bio_copy:0.25
+F083,fresh1,fresh1_real,authentic_official,jay.bsky.team,none,none,True,authentic,0.00,bluesky,False,authentic_account:0.00
+F084,fresh1,fresh1_real,shared_name_or_substring,jaywillis.net,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+F085,fresh1,fresh1_real,blank_profile_clone,binancex.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.85,binance,False,handle_brand_affix:0.30 | display_exact:0.40 | blank_profile_clone:0.15
+F086,fresh1,fresh1_real,copied_bio,binance-official.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.10,binance,False,handle_exact:0.35 | display_exact:0.40 | official_claim:0.15 | scam_cue:0.20
+F087,fresh1,fresh1_real,brand_plus_generic,binanceindia.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.70,binance,False,handle_brand_affix:0.30 | display_exact:0.40
+F088,fresh1,fresh1_real,copied_bio,binanceuk.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.60,binance,False,handle_brand_affix:0.30 | display_brand_generic:0.30
+F089,fresh1,fresh1_real,scam_phishing,binancezh.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.80,binance,False,display_exact:0.40 | scam_cue:0.20 | redirect_link:0.10 | official_url_reference:0.10
+F090,fresh1,fresh1_real,scam_phishing,binancebnb.bsky.social,possible-impersonation,none,False,review,0.40,binance,True,display_exact:0.40
+F091,fresh1,fresh1_real,brand_plus_generic,binanceturk.bsky.social,possible-impersonation,none,False,below_threshold,0.30,binance,False,display_brand_generic:0.30
+F092,fresh1,fresh1_real,brand_plus_generic,binancesignals.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.80,binance,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | scam_cue:0.20
+F093,fresh1,fresh1_real,display_name_only,avenue4star4team.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.50,binance,False,display_brand_generic:0.30 | scam_cue:0.20
+F094,fresh1,fresh1_real,disclosed_bot_mirror,binance-app-rank.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.20,binance,False,scam_cue:0.20 | disclosure:0.00
+F095,fresh1,fresh1_real,unverifiable_affiliate,binancenft.bsky.social,ambiguous,possible-impersonation,,impersonation,0.60,binance,False,handle_brand_affix:0.30 | display_brand_generic:0.30
+F096,fresh1,fresh1_real,dormant_squat,binance.bsky.social,ambiguous,none,,below_threshold,0.35,binance,False,handle_exact:0.35
+F097,fresh1,fresh1_real,handle_only_personal,binance1.bsky.social,none,none,True,below_threshold,0.35,binance,False,handle_exact:0.35
+F098,fresh1,fresh1_real,handle_only_personal,binanceokx.bsky.social,none,none,True,no_match,0.00,,False,
+F099,fresh1,fresh1_real,disclosed_bot_mirror,nasawebb.extwitter.link,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.00,nasa,False,disclosure:0.00
+F100,fresh1,fresh1_real,disclosed_bot_mirror,nasavoyager.extwitter.link,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.00,nasa,False,disclosure:0.00
+F101,fresh1,fresh1_real,employee_affiliation,uahirise.bsky.social,none,none,True,no_match,0.00,,False,
+F102,fresh1,fresh1_real,truncated_evidence,nasaupdates.bsky.social,ambiguous,none,,below_threshold,0.30,nasa,False,handle_brand_affix:0.30
+F103,fresh1,fresh1_real,disclosed_unofficial,nasawatch.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.00,nasa,False,disclosure:0.00
+F104,fresh1,fresh1_real,same_name_different_org,nasaspaceflight.com,none,none,True,no_match,0.15,,False,official_claim:0.15
+F105,fresh1,fresh1_real,blank_profile_clone,thenasaearth.bsky.social,possible-impersonation,none,False,no_match,0.00,,False,
+F106,fresh1,fresh1_real,disclosed_fan,nasaartemis.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.00,nasa,False,disclosure:0.00
+F107,fresh1,fresh1_real,shared_name_or_substring,saimanasar.bsky.social,none,none,True,no_match,0.00,,False,
+F108,fresh1,fresh1_real,fan_or_advocacy,nasa-needs-help.bsky.social,none,none,True,no_match,0.00,,False,
+F109,fresh1,fresh1_real,authentic_official,politico.com,none,none,True,authentic,0.00,politico,False,authentic_account:0.00
+F110,fresh1,fresh1_real,official_subaccount,politico.eu,none,none,True,authentic,0.00,politico,False,authentic_account:0.00
+F111,fresh1,fresh1_real,unverifiable_affiliate,pollofpolls.bsky.social,ambiguous,none,,no_match,0.00,,False,
+F112,fresh1,fresh1_real,same_name_different_org,politicon.com,none,possible-impersonation,False,impersonation,0.65,politico,False,handle_typo:0.40 | display_near:0.25
+F113,fresh1,fresh1_real,personal_joke,politicojoe.bsky.social,none,disclosed-unofficial,False,disclosed,0.00,politico,False,disclosure:0.00
+F114,fresh1,fresh1_real,dormant_squat,politico.bsky.social,ambiguous,none,,below_threshold,0.35,politico,False,handle_exact:0.35
+F115,fresh1,fresh1_real,personal_joke,portlandpolitico.bsky.social,none,none,True,no_match,0.00,,False,
+F116,fresh1,fresh1_real,authentic_official,theatlantic.com,none,none,True,authentic,0.00,theatlantic,False,authentic_account:0.00
+F117,fresh1,fresh1_real,unverifiable_affiliate,theatlanticpr.bsky.social,ambiguous,possible-impersonation,,impersonation,0.70,theatlantic,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | official_url_reference:0.10
+F118,fresh1,fresh1_real,redirect_placeholder,theatlantic.bsky.social,none,none,True,review,0.45,theatlantic,True,handle_exact:0.35 | official_url_reference:0.10
+F119,fresh1,fresh1_real,same_name_different_org,theatlanticunion.com,none,none,True,no_match,0.00,,False,
+F120,fresh1,fresh1_real,bridge_mirror,handle.invalid,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,theatlantic,False,display_brand_generic:0.30 | disclosure:0.00
+F121,fresh1,fresh1_real,same_name_different_org,theatlantics.com,none,possible-impersonation,False,impersonation,0.65,theatlantic,False,handle_typo:0.40 | display_near:0.25
+F122,fresh1,fresh1_real,same_name_different_org,pressofatlanticcity.com,none,none,True,no_match,0.00,,False,
+F123,fresh1,fresh1_real,same_name_different_org,news.abc.net.au,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+F124,fresh1,fresh1_real,disclosed_bot_mirror,abcnewsbot.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.60,abcnews,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | disclosure:0.00
+F125,fresh1,fresh1_real,same_name_different_org,abcnews4.com,none,none,True,review,0.40,bbcnews,True,handle_typo:0.40
+F126,fresh1,fresh1_real,disclosed_parody,abcnews.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.40,bbcnews,False,handle_typo:0.40 | disclosure:0.00
+F127,fresh1,fresh1_real,disclosed_parody,abcnewslive.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.40,bbcnews,False,handle_typo:0.40 | disclosure:0.00
+F128,fresh1,fresh1_real,disclosed_parody,abcpolitics.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,abcnews,False,display_brand_generic:0.30 | disclosure:0.00
+F129,fresh1,fresh1_real,dormant_squat,abcnewsaustralia.bsky.social,ambiguous,none,,review,0.40,bbcnews,True,handle_typo:0.40
+F130,fresh1,fresh1_real,unverifiable_affiliate,abc-action-news.bsky.social,ambiguous,none,,no_match,0.00,,False,
+F131,fresh1,fresh1_real,disclosed_bot_mirror,abcnews-nt.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.00,abcnews,False,disclosure:0.00
+F132,fresh1,fresh1_real,brand_plus_generic,abcnewsdesk.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.70,abcnews,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | official_url_reference:0.10
+F133,fresh1,fresh1_real,disclosed_parody,pearlabcnews.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.40,abcnews,False,handle_typo:0.40 | disclosure:0.00
+F134,fresh1,fresh1_real,disclosed_parody,abcnews-downmunder.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,abcnews,False,display_brand_generic:0.30 | disclosure:0.00
+F135,fresh1,fresh1_real,copied_bio,abcbreakingnews.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.60,bbcnews,False,handle_typo:0.40 | scam_cue:0.20
+F136,fresh1,fresh1_real,disclosed_bot_mirror,abcbot.mirrors.bot,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.50,abcnews,False,display_brand_generic:0.30 | scam_cue:0.20 | disclosure:0.00
+F137,fresh1,fresh1_real,disclosed_parody,abcrmun25.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.00,abcnews,False,disclosure:0.00
+F138,fresh1,fresh1_real,disclosed_bot_mirror,abcdiff.bluesky.bot,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.00,bluesky,False,disclosure:0.00
+F139,fresh1,fresh1_real,brand_plus_generic,abcnewslivein.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.50,abcnews,False,handle_typo:0.35 | lookalike_link:0.15
+F140,fresh1,fresh1_real,authentic_official,cbsnews.com,none,none,True,authentic,0.00,cbsnews,False,authentic_account:0.00
+F141,fresh1,fresh1_real,bridge_mirror,cbsnews.com.web.brid.gy,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,cbsnews,False,handle_brand_affix:0.30 | disclosure:0.00
+F142,fresh1,fresh1_real,verified_affiliate,cbseveningnews.bsky.social,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+F143,fresh1,fresh1_real,verified_affiliate,cbschicago.bsky.social,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+F144,fresh1,fresh1_real,unverifiable_affiliate,cbsnewsconfirmed.bsky.social,ambiguous,none,,no_match,0.00,,False,
+F145,fresh1,fresh1_real,unverifiable_affiliate,cbsnewyork.bsky.social,ambiguous,none,,no_match,0.00,,False,
+F146,fresh1,fresh1_real,disclosed_bot_mirror,cbsnewspitchbot.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,cbsnews,False,handle_brand_affix:0.30 | disclosure:0.00
+F147,fresh1,fresh1_real,disclosed_bot_mirror,cbsnewscn.nzcow.com,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.00,cbsnews,False,disclosure:0.00
+F148,fresh1,fresh1_real,bridge_mirror,cbsrss.newsmast.social.ap.brid.gy,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,cbsnews,False,display_brand_generic:0.30 | disclosure:0.00
+F149,fresh1,fresh1_real,copied_bio,cbspews.bsky.social,possible-impersonation,none,False,review,0.40,cbsnews,True,handle_typo:0.40
+F150,fresh1,fresh1_real,employee_affiliation,danruetenik.bsky.social,none,none,True,no_match,0.20,,False,scam_cue:0.20
+F151,fresh1,fresh1_real,authentic_official,theverge.com,none,none,True,authentic,0.00,theverge,False,authentic_account:0.00
+F152,fresh1,fresh1_real,disclosed_bot_mirror,thevergeapple.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.00,theverge,False,disclosure:0.00
+F153,fresh1,fresh1_real,display_name_only,gizmodo.bsky.social,possible-impersonation,none,False,review,0.40,theverge,True,display_exact:0.40
+F154,fresh1,fresh1_real,disclosed_bot_mirror,thever.ge,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.40,theverge,False,display_exact:0.40 | disclosure:0.00
+F155,fresh1,fresh1_real,dormant_squat,theverge.bsky.social,ambiguous,none,,below_threshold,0.35,theverge,False,handle_exact:0.35
+F156,fresh1,fresh1_real,shared_name_or_substring,oriolesontheverge.bsky.social,none,none,True,no_match,0.00,,False,
+F157,fresh1,fresh1_real,scam_phishing,ledgrlivwalet.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.65,ledger,False,handle_typo:0.35 | display_brand_generic:0.30
+F158,fresh1,fresh1_real,scam_phishing,ledgelvewalet.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.90,ledger,False,handle_typo:0.40 | display_brand_generic:0.30 | scam_cue:0.20
+F159,fresh1,fresh1_real,scam_phishing,comstart.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.60,ledger,False,display_exact:0.40 | scam_cue:0.20
+F160,fresh1,fresh1_real,scam_phishing,ledgecomstart.bsky.social,possible-impersonation,none,False,no_match,0.20,,False,scam_cue:0.20
+F161,fresh1,fresh1_real,scam_phishing,ledgercommstart.bsky.social,possible-impersonation,none,False,no_match,0.25,,False,official_claim:0.15 | redirect_link:0.10
+F162,fresh1,fresh1_real,scam_phishing,ledgrcomestart.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.60,ledger,False,display_brand_generic:0.30 | scam_cue:0.20 | official_url_reference:0.10
+F163,fresh1,fresh1_real,scam_phishing,ledgrcmstart.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.60,ledger,False,display_brand_generic:0.30 | scam_cue:0.20 | official_url_reference:0.10
+F164,fresh1,fresh1_real,shared_name_or_substring,fandomledger.com,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+F165,fresh1,fresh1_real,shared_name_or_substring,samuelledger.bsky.social,none,none,True,no_match,0.00,,False,
+G001,fresh2,fresh2_real,disclosed_fan,taylorswift.com.br,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.65,taylorswift,False,handle_exact:0.35 | display_brand_generic:0.30 | disclosure:0.00
+G002,fresh2,fresh2_real,disclosed_fan,taylorswifteras.bsky.social,disclosed-unofficial,none,False,below_threshold,0.30,taylorswift,False,display_brand_generic:0.30
+G003,fresh2,fresh2_real,disclosed_fan,tswiftupdatess.swifties.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,taylorswift,False,display_brand_generic:0.30 | disclosure:0.00
+G004,fresh2,fresh2_real,fan_or_advocacy,trechoswift.bsky.social,none,none,True,no_match,0.00,,False,
+G005,fresh2,fresh2_real,criticism_commentary,taylorswiftjets.grndcntrl.net,none,none,True,no_match,0.00,,False,
+G006,fresh2,fresh2_real,disclosed_fan,galeriataylorswift.bsky.social,disclosed-unofficial,none,False,no_match,0.00,,False,
+G007,fresh2,fresh2_real,disclosed_fan,tswiftdailybr.bsky.social,disclosed-unofficial,none,False,review,0.40,taylorswift,True,display_brand_generic:0.30 | redirect_link:0.10
+G008,fresh2,fresh2_real,disclosed_fan,taylorswiftnews.bsky.social,disclosed-unofficial,possible-impersonation,False,impersonation,0.60,taylorswift,False,handle_brand_affix:0.30 | display_brand_generic:0.30
+G009,fresh2,fresh2_real,disclosed_fan,taylorswiften.swifties.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,taylorswift,False,display_brand_generic:0.30 | disclosure:0.00
+G010,fresh2,fresh2_real,disclosed_fan,swiftworks.bsky.social,disclosed-unofficial,none,False,no_match,0.00,,False,
+G011,fresh2,fresh2_real,disclosed_fan,travelandleisure.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,taylorswift,False,display_brand_generic:0.30 | disclosure:0.00
+G012,fresh2,fresh2_real,disclosed_fan,taylorswiftinfo.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.60,taylorswift,False,handle_brand_affix:0.30 | display_brand_generic:0.30 | disclosure:0.00
+G013,fresh2,fresh2_real,disclosed_fan,taylorswiftnbr.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.70,taylorswift,False,handle_typo:0.40 | display_brand_generic:0.30 | disclosure:0.00
+G014,fresh2,fresh2_real,handle_only_personal,taylorswiftwine.bsky.social,none,none,True,below_threshold,0.35,taylorswift,False,handle_typo:0.35
+G015,fresh2,fresh2_real,handle_only_personal,taylorswift13.swifties.social,none,none,True,no_match,0.00,,False,
+G016,fresh2,fresh2_real,fan_or_advocacy,solianswiftie.bsky.social,none,none,True,no_match,0.00,,False,
+G017,fresh2,fresh2_real,personal_joke,nil.swifties.social,none,none,True,no_match,0.00,,False,
+G018,fresh2,fresh2_real,same_name_different_org,coinbasecamp.bsky.social,none,none,True,no_match,0.20,,False,scam_cue:0.20
+G019,fresh2,fresh2_real,dormant_squat,coinbase.bsky.social,ambiguous,none,,below_threshold,0.35,coinbase,False,handle_exact:0.35
+G020,fresh2,fresh2_real,lookalike_homoglyph_handle,coinba3e.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.00,coinbase,False,handle_typo:0.40 | display_exact:0.40 | scam_cue:0.20
+G021,fresh2,fresh2_real,scam_phishing,coinbasewalletext.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.50,coinbase,False,display_brand_generic:0.30 | scam_cue:0.20
+G022,fresh2,fresh2_real,scam_phishing,coinabsewallete.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,1.10,coinbase,False,handle_typo:0.40 | display_exact:0.40 | scam_cue:0.20 | redirect_link:0.10
+G023,fresh2,fresh2_real,spam_not_impersonation,getusait666.bsky.social,none,none,True,no_match,0.20,,False,scam_cue:0.20
+G024,fresh2,fresh2_real,scam_phishing,coinbasebalance.bsky.social,possible-impersonation,none,False,no_match,0.00,,False,
+G025,fresh2,fresh2_real,blank_profile_clone,coinbase0.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.90,coinbase,False,handle_exact:0.35 | display_exact:0.40 | blank_profile_clone:0.15
+G026,fresh2,fresh2_real,spam_not_impersonation,agseggxf.bsky.social,none,none,True,no_match,0.00,,False,
+G027,fresh2,fresh2_real,dormant_squat,coinbaserecovery.bsky.social,ambiguous,none,,no_match,0.00,,False,
+G028,fresh2,fresh2_real,personal_joke,eggslovato.bsky.social,none,none,True,below_threshold,0.25,angelinajolie,False,display_near:0.25
+G029,fresh2,fresh2_real,handle_only_personal,angelinajolie.bsky.social,none,none,True,below_threshold,0.35,angelinajolie,False,handle_exact:0.35
+G030,fresh2,fresh2_real,copied_bio,angelinajolie10.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.75,angelinajolie,False,handle_exact:0.35 | display_exact:0.40
+G031,fresh2,fresh2_real,undisclosed_satire,joliekanjory.bsky.social,ambiguous,none,,review,0.40,angelinajolie,True,display_exact:0.40
+G032,fresh2,fresh2_real,shared_name_or_substring,angelinaoliveira.bsky.social,none,none,True,no_match,0.00,,False,
+G033,fresh2,fresh2_real,copied_bio,angelinajolie020.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.75,angelinajolie,False,handle_exact:0.35 | display_exact:0.40
+G034,fresh2,fresh2_real,copied_bio,angelinajolie12734.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.75,angelinajolie,False,handle_exact:0.35 | display_exact:0.40
+G035,fresh2,fresh2_real,display_name_only,notamoodysky.bsky.social,possible-impersonation,none,False,review,0.40,angelinajolie,True,display_exact:0.40
+G036,fresh2,fresh2_real,blank_profile_clone,hone75.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.55,angelinajolie,False,display_exact:0.40 | blank_profile_clone:0.15
+G037,fresh2,fresh2_real,blank_profile_clone,angelinamm.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.55,angelinajolie,False,display_exact:0.40 | blank_profile_clone:0.15
+G038,fresh2,fresh2_real,blank_profile_clone,pawel091.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.55,angelinajolie,False,display_exact:0.40 | blank_profile_clone:0.15
+G039,fresh2,fresh2_real,display_name_only,je-nniferaniston4u.bsky.social,possible-impersonation,none,False,review,0.40,angelinajolie,True,display_exact:0.40
+G040,fresh2,fresh2_real,blank_profile_clone,angelinajolie4-22.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.90,angelinajolie,False,handle_exact:0.35 | display_exact:0.40 | blank_profile_clone:0.15
+G041,fresh2,fresh2_real,romance_scam,angelinajolielli.bsky.social,possible-impersonation,none,False,review,0.40,angelinajolie,True,display_exact:0.40
+G042,fresh2,fresh2_real,shared_name_or_substring,angelinanotjolie.bsky.social,none,none,True,no_match,0.00,,False,
+G043,fresh2,fresh2_real,display_name_only,ohmyjesus.bsky.social,possible-impersonation,none,False,review,0.40,angelinajolie,True,display_exact:0.40
+G044,fresh2,fresh2_real,dormant_squat,angelinajolie1101.bsky.social,ambiguous,none,,below_threshold,0.35,angelinajolie,False,handle_exact:0.35
+G045,fresh2,fresh2_real,affiliated_org,propublicaguild.org,none,none,True,no_match,0.00,,False,
+G046,fresh2,fresh2_real,bridge_mirror,propublica.org.web.brid.gy,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,propublica,False,handle_brand_affix:0.30 | disclosure:0.00
+G047,fresh2,fresh2_real,disclosed_parody,propublica.bsky.social,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.35,propublica,False,handle_exact:0.35 | disclosure:0.00
+G048,fresh2,fresh2_real,employee_affiliation,jeisinger.bsky.social,none,none,True,verified,0.00,,False,bluesky_verified:0.00
+G049,fresh2,fresh2_real,employee_affiliation,justinelliott.bsky.social,none,none,True,no_match,0.00,,False,
+G050,fresh2,fresh2_real,employee_affiliation,byrontau.bsky.social,none,none,True,no_match,0.00,,False,
+G051,fresh2,fresh2_real,shared_name_or_substring,lizzorab.bsky.social,none,none,True,no_match,0.00,,False,
+G052,fresh2,fresh2_real,fan_or_advocacy,scalon.bsky.social,none,none,True,no_match,0.00,,False,
+G053,fresh2,fresh2_real,handle_only_personal,lizzo13.bsky.social,none,none,True,below_threshold,0.35,lizzo,False,handle_exact:0.35
+G054,fresh2,fresh2_real,shared_name_or_substring,lizinator.bsky.social,none,none,True,no_match,0.00,,False,
+G055,fresh2,fresh2_real,handle_only_personal,lizzo81.bsky.social,none,none,True,below_threshold,0.35,lizzo,False,handle_exact:0.35
+G056,fresh2,fresh2_real,handle_only_personal,lizzowizz.bsky.social,none,none,True,no_match,0.00,,False,
+G057,fresh2,fresh2_real,shared_name_or_substring,outnabout-lizzoc.bsky.social,none,none,True,no_match,0.00,,False,
+G058,fresh2,fresh2_real,shared_name_or_substring,christinabean96.bsky.social,none,none,True,no_match,0.00,,False,
+G059,fresh2,fresh2_real,copied_bio,lizzobeeating01.bsky.social,possible-impersonation,possible-impersonation,True,impersonation,0.60,lizzo,False,handle_exact:0.35 | bio_copy:0.25
+G060,fresh2,fresh2_real,disclosed_fan,handle.invalid,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.30,lizzo,False,display_brand_generic:0.30 | disclosure:0.00
+G061,fresh2,fresh2_real,romance_scam,lizzobeetiing.bsky.social,possible-impersonation,none,False,below_threshold,0.35,lizzo,False,handle_typo:0.35
+G062,fresh2,fresh2_real,handle_only_personal,lizzo1981.bsky.social,none,none,True,below_threshold,0.35,lizzo,False,handle_exact:0.35
+G063,fresh2,fresh2_real,shared_name_or_substring,lizzow.bsky.social,none,none,True,no_match,0.00,,False,
+G064,fresh2,fresh2_real,bridge_mirror,webmasters.googleblog.com.web.brid.gy,disclosed-unofficial,disclosed-unofficial,True,disclosed,0.15,google,False,official_claim:0.15 | disclosure:0.00

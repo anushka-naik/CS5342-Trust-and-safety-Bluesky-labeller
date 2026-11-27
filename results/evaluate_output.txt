@@ -1,0 +1,165 @@
+
+=== full on dev: 202 scored cases (6 ambiguous excluded)
+accuracy 0.985   macro-F1 over labels 0.984
+label                             P      R     F1   TP   FP   FN  supp
+possible-impersonation        0.971  1.000  0.985   33    1    0    33
+disclosed-unofficial          0.938  1.000  0.968   30    2    0    30
+unverified-official-claim     1.000  1.000  1.000    4    0    0     4
+none                          1.000  0.978  0.989  132    0    3   135
+possible-impersonation caught by label OR human-review queue: 1.000  (queue size 3, of which 3 not impersonation)
+possible-impersonation: precision 95% CI [0.897, 1.000]  recall 95% CI [1.000, 1.000]
+confusion (rows = gold, cols = predicted):
+          PI    DU   UOC  none
+    PI    33     0     0     0
+    DU     0    30     0     0
+   UOC     0     0     4     0
+  none     1     2     0   132
+  collected_real   n=90   accuracy=0.976
+  handoff_real     n=77   accuracy=0.987
+  synthetic        n=41   accuracy=1.000
+
+=== full on test: 202 scored cases (11 ambiguous excluded)
+accuracy 0.985   macro-F1 over labels 0.986
+label                             P      R     F1   TP   FP   FN  supp
+possible-impersonation        1.000  0.947  0.973   36    0    2    38
+disclosed-unofficial          0.970  1.000  0.985   32    1    0    32
+unverified-official-claim     1.000  1.000  1.000    4    0    0     4
+none                          0.984  0.992  0.988  127    2    1   128
+possible-impersonation caught by label OR human-review queue: 1.000  (queue size 2, of which 0 not impersonation)
+possible-impersonation: precision 95% CI [1.000, 1.000]  recall 95% CI [0.864, 1.000]
+confusion (rows = gold, cols = predicted):
+          PI    DU   UOC  none
+    PI    36     0     0     2
+    DU     0    32     0     0
+   UOC     0     0     4     0
+  none     0     1     0   127
+  collected_real   n=101  accuracy=0.989
+  handoff_real     n=73   accuracy=1.000
+  synthetic        n=39   accuracy=0.949
+
+=== full on redteam: 24 scored cases (0 ambiguous excluded)
+accuracy 1.000   macro-F1 over labels 1.000
+label                             P      R     F1   TP   FP   FN  supp
+possible-impersonation        1.000  1.000  1.000   16    0    0    16
+disclosed-unofficial          1.000  1.000  1.000    4    0    0     4
+unverified-official-claim     1.000  1.000  1.000    1    0    0     1
+none                          1.000  1.000  1.000    3    0    0     3
+possible-impersonation caught by label OR human-review queue: 1.000  (queue size 1, of which 1 not impersonation)
+possible-impersonation: precision 95% CI [1.000, 1.000]  recall 95% CI [1.000, 1.000]
+confusion (rows = gold, cols = predicted):
+          PI    DU   UOC  none
+    PI    16     0     0     0
+    DU     0     4     0     0
+   UOC     0     0     1     0
+  none     0     0     0     3
+  redteam          n=24   accuracy=1.000
+
+=== full on fresh1: 143 scored cases (22 ambiguous excluded)
+accuracy 0.874   macro-F1 over labels 0.874
+label                             P      R     F1   TP   FP   FN  supp
+possible-impersonation        0.903  0.737  0.812   28    3   10    38
+disclosed-unofficial          0.974  0.902  0.937   37    1    4    41
+unverified-official-claim       n/a    n/a  0.000    0    0    0     0
+none                          0.811  0.938  0.870   60   14    4    64
+possible-impersonation caught by label OR human-review queue: 0.895  (queue size 12, of which 6 not impersonation)
+possible-impersonation: precision 95% CI [0.788, 1.000]  recall 95% CI [0.583, 0.875]
+confusion (rows = gold, cols = predicted):
+          PI    DU   UOC  none
+    PI    28     0     0    10
+    DU     0    37     0     4
+   UOC     0     0     0     0
+  none     3     1     0    60
+  fresh1_real      n=165  accuracy=0.874
+
+=== full on fresh2: 60 scored cases (4 ambiguous excluded)
+accuracy 0.817   macro-F1 over labels 0.787
+label                             P      R     F1   TP   FP   FN  supp
+possible-impersonation        0.923  0.667  0.774   12    1    6    18
+disclosed-unofficial          1.000  0.667  0.800   10    0    5    15
+unverified-official-claim       n/a    n/a  0.000    0    0    0     0
+none                          0.730  1.000  0.844   27   10    0    27
+possible-impersonation caught by label OR human-review queue: 0.889  (queue size 5, of which 1 not impersonation)
+possible-impersonation: precision 95% CI [0.750, 1.000]  recall 95% CI [0.417, 0.882]
+confusion (rows = gold, cols = predicted):
+          PI    DU   UOC  none
+    PI    12     0     0     6
+    DU     1    10     0     4
+   UOC     0     0     0     0
+  none     0     0     0    27
+  fresh2_real      n=64   accuracy=0.817
+
+=== full on REAL data only (dev+test): 324 scored cases (17 ambiguous excluded)
+accuracy 0.988   macro-F1 over labels 0.983
+label                             P      R     F1   TP   FP   FN  supp
+possible-impersonation        0.968  0.968  0.968   30    1    1    31
+disclosed-unofficial          0.963  1.000  0.981   52    2    0    52
+unverified-official-claim     1.000  1.000  1.000    3    0    0     3
+none                          0.996  0.987  0.992  235    1    3   238
+possible-impersonation caught by label OR human-review queue: 1.000  (queue size 4, of which 3 not impersonation)
+possible-impersonation: precision 95% CI [0.892, 1.000]  recall 95% CI [0.889, 1.000]
+confusion (rows = gold, cols = predicted):
+          PI    DU   UOC  none
+    PI    30     0     0     1
+    DU     0    52     0     0
+   UOC     0     0     3     0
+  none     1     2     0   235
+
+=== full on SYNTHETIC data only (dev+test): 80 scored cases (0 ambiguous excluded)
+accuracy 0.975   macro-F1 over labels 0.980
+label                             P      R     F1   TP   FP   FN  supp
+possible-impersonation        1.000  0.975  0.987   39    0    1    40
+disclosed-unofficial          0.909  1.000  0.952   10    1    0    10
+unverified-official-claim     1.000  1.000  1.000    5    0    0     5
+none                          0.960  0.960  0.960   24    1    1    25
+possible-impersonation caught by label OR human-review queue: 1.000  (queue size 1, of which 0 not impersonation)
+possible-impersonation: precision 95% CI [1.000, 1.000]  recall 95% CI [0.917, 1.000]
+confusion (rows = gold, cols = predicted):
+          PI    DU   UOC  none
+    PI    39     0     0     1
+    DU     0    10     0     0
+   UOC     0     0     5     0
+  none     0     1     0    24
+
+=== ablation (possible-impersonation)
+preset        split       acc      P      R     F1   FP   FN
+exact-name    dev       0.510  0.301  0.848  0.444   65    5
+exact-name    test      0.495  0.337  0.816  0.477   61    7
+exact-name    fresh1    0.490  0.550  0.579  0.564   18   16
+exact-name    fresh2    0.683  1.000  0.778  0.875    0    4
+lookalike     dev       0.475  0.254  1.000  0.405   97    0
+lookalike     test      0.490  0.280  0.974  0.435   95    1
+lookalike     fresh1    0.455  0.351  0.711  0.470   50   11
+lookalike     fresh2    0.650  0.516  0.889  0.653   15    2
+exclusions    dev       0.960  0.846  1.000  0.917    6    0
+exclusions    test      0.965  0.881  0.974  0.925    5    1
+exclusions    fresh1    0.748  0.600  0.711  0.651   18   11
+exclusions    fresh2    0.783  0.640  0.889  0.744    9    2
+risk-score    dev       0.980  1.000  0.939  0.969    0    2
+risk-score    test      0.950  0.968  0.789  0.870    1    8
+risk-score    fresh1    0.699  0.667  0.263  0.377    5   28
+risk-score    fresh2    0.717  0.889  0.444  0.593    1   10
+profile-cues  dev       0.990  1.000  1.000  1.000    0    0
+profile-cues  test      0.980  1.000  0.921  0.959    0    3
+profile-cues  fresh1    0.769  0.800  0.526  0.635    5   18
+profile-cues  fresh2    0.767  0.917  0.611  0.733    1    7
+full          dev       0.985  0.971  1.000  0.985    1    0
+full          test      0.985  1.000  0.947  0.973    0    2
+full          fresh1    0.874  0.903  0.737  0.812    3   10
+full          fresh2    0.817  0.923  0.667  0.774    1    6
+
+=== efficiency (offline)
+  decisions_timed              2105
+  load_seconds                 0.001
+  latency_ms_mean              3.701
+  latency_ms_median            3.734
+  latency_ms_p95               9.524
+  latency_ms_max               23.404
+  throughput_per_second        270.181
+  peak_memory_mb               2.093
+  memory_after_load_mb         0.388
+  network_calls_offline        0
+  network_calls_live_per_post  2 (getProfile + getPosts) + 1 PLC audit-log call; profiles are cached
+  registry_entities            51
+  cache_entries_after_run      8860
+
+wrote results/ (metrics.json, predictions.csv, errors_*.md, charts)
